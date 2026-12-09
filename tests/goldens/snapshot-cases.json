@@ -1,0 +1,8086 @@
+[
+ {
+  "name": "aria-hidden",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "aria-hidden": "true"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "aria-hidden-bool",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "aria-hidden": true
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "aria-hidden-spaced",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "aria-hidden": " TRUE "
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "display-none",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "display: none"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "visibility-hidden",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "visibility:hidden"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "hidden-attribute",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "hidden": ""
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "inert",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "inert": ""
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "hidden-input",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "HIDDEN",
+        "aria-label": "x"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"x\" type=\"HIDDEN\"> </input>",
+    "text_40": "<title> t <input aria-label=\"x\"… </inpu…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "cascade-1",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "display:none; display:block"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t Submit order"
+     ],
+     "button": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "BUTTON": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "checkbox": [
+      [],
+      "t Submit order"
+     ],
+     "textbox": [
+      [],
+      "t Submit order"
+     ],
+     "combobox": [
+      [],
+      "t Submit order"
+     ],
+     "listbox": [
+      [],
+      "t Submit order"
+     ],
+     "searchbox": [
+      [],
+      "t Submit order"
+     ],
+     "spinbutton": [
+      [],
+      "t Submit order"
+     ],
+     "link": [
+      [],
+      "t Submit order"
+     ],
+     "radio": [
+      [],
+      "t Submit order"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "cascade-2",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "display:block; display:none"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "cascade-3",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "display:none !important; display:block"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "cascade-4",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "display:none; display:block !important"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t Submit order"
+     ],
+     "button": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "BUTTON": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "checkbox": [
+      [],
+      "t Submit order"
+     ],
+     "textbox": [
+      [],
+      "t Submit order"
+     ],
+     "combobox": [
+      [],
+      "t Submit order"
+     ],
+     "listbox": [
+      [],
+      "t Submit order"
+     ],
+     "searchbox": [
+      [],
+      "t Submit order"
+     ],
+     "spinbutton": [
+      [],
+      "t Submit order"
+     ],
+     "link": [
+      [],
+      "t Submit order"
+     ],
+     "radio": [
+      [],
+      "t Submit order"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "cascade-5",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "visibility:hidden !important; visibility:visible !important"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t Submit order"
+     ],
+     "button": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "BUTTON": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "checkbox": [
+      [],
+      "t Submit order"
+     ],
+     "textbox": [
+      [],
+      "t Submit order"
+     ],
+     "combobox": [
+      [],
+      "t Submit order"
+     ],
+     "listbox": [
+      [],
+      "t Submit order"
+     ],
+     "searchbox": [
+      [],
+      "t Submit order"
+     ],
+     "spinbutton": [
+      [],
+      "t Submit order"
+     ],
+     "link": [
+      [],
+      "t Submit order"
+     ],
+     "radio": [
+      [],
+      "t Submit order"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "cascade-6",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "visibility:hidden !important; visibility:visible"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "cascade-invalid-display",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "display:none; display:not-a-display-value"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "cascade-invalid-visibility",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "visibility:hidden; visibility:not-a-visibility-value"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "important-variants",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "DISPLAY : NONE ! IMPORTANT\n; display:block"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "visibility-collapse",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "visibility: collapse"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "visibility-inherit",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DIV",
+       {
+        "style": "visibility:hidden"
+       },
+       [
+        "BUTTON",
+        {
+         "style": "visibility:inherit"
+        },
+        "In"
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <div> <button> In </button>",
+    "text_40": "<title> t <div> <button> In </button>",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "visibility-override",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DIV",
+       {
+        "style": "visibility:hidden"
+       },
+       "Hidden parent text",
+       [
+        "BUTTON",
+        {
+         "style": "visibility:visible"
+        },
+        "Submit order"
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <div> Hidden parent text <button> Submit order </button>",
+    "text_40": "<title> t <div> Hidden parent text <but…",
+    "semantics": {
+     "null": [
+      [],
+      "t Submit order"
+     ],
+     "button": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "BUTTON": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "checkbox": [
+      [],
+      "t Submit order"
+     ],
+     "textbox": [
+      [],
+      "t Submit order"
+     ],
+     "combobox": [
+      [],
+      "t Submit order"
+     ],
+     "listbox": [
+      [],
+      "t Submit order"
+     ],
+     "searchbox": [
+      [],
+      "t Submit order"
+     ],
+     "spinbutton": [
+      [],
+      "t Submit order"
+     ],
+     "link": [
+      [],
+      "t Submit order"
+     ],
+     "radio": [
+      [],
+      "t Submit order"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "style-no-colon",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "style": "display;none"
+       },
+       "Submit order"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> Submit order </button>",
+    "text_40": "<title> t <button> Submit order </butto…",
+    "semantics": {
+     "null": [
+      [],
+      "t Submit order"
+     ],
+     "button": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "BUTTON": [
+      [
+       "Submit order"
+      ],
+      "t Submit order"
+     ],
+     "checkbox": [
+      [],
+      "t Submit order"
+     ],
+     "textbox": [
+      [],
+      "t Submit order"
+     ],
+     "combobox": [
+      [],
+      "t Submit order"
+     ],
+     "listbox": [
+      [],
+      "t Submit order"
+     ],
+     "searchbox": [
+      [],
+      "t Submit order"
+     ],
+     "spinbutton": [
+      [],
+      "t Submit order"
+     ],
+     "link": [
+      [],
+      "t Submit order"
+     ],
+     "radio": [
+      [],
+      "t Submit order"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "nested-text",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {},
+       [
+        "SPAN",
+        {},
+        "Place order"
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> <span> Place order </button>",
+    "text_40": "<title> t <button> <span> Place order <…",
+    "semantics": {
+     "null": [
+      [],
+      "t Place order"
+     ],
+     "button": [
+      [
+       "Place order"
+      ],
+      "t Place order"
+     ],
+     "BUTTON": [
+      [
+       "Place order"
+      ],
+      "t Place order"
+     ],
+     "checkbox": [
+      [],
+      "t Place order"
+     ],
+     "textbox": [
+      [],
+      "t Place order"
+     ],
+     "combobox": [
+      [],
+      "t Place order"
+     ],
+     "listbox": [
+      [],
+      "t Place order"
+     ],
+     "searchbox": [
+      [],
+      "t Place order"
+     ],
+     "spinbutton": [
+      [],
+      "t Place order"
+     ],
+     "link": [
+      [],
+      "t Place order"
+     ],
+     "radio": [
+      [],
+      "t Place order"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "explicit-role",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DIV",
+       {
+        "role": "CHECKBOX",
+        "aria-label": "Say \"Go\""
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <div role=\"CHECKBOX\" aria-label=\"Say \"Go\"\">",
+    "text_40": "<title> t <div role=\"CHECKBOX\"…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [
+       "Say \"Go\""
+      ],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "explicit-role-multi",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DIV",
+       {
+        "role": "  link button "
+       },
+       "Two roles"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <div role=\" link button \"> Two roles",
+    "text_40": "<title> t <div role=\" link button \"> Tw…",
+    "semantics": {
+     "null": [
+      [],
+      "t Two roles"
+     ],
+     "button": [
+      [],
+      "t Two roles"
+     ],
+     "BUTTON": [
+      [],
+      "t Two roles"
+     ],
+     "checkbox": [
+      [],
+      "t Two roles"
+     ],
+     "textbox": [
+      [],
+      "t Two roles"
+     ],
+     "combobox": [
+      [],
+      "t Two roles"
+     ],
+     "listbox": [
+      [],
+      "t Two roles"
+     ],
+     "searchbox": [
+      [],
+      "t Two roles"
+     ],
+     "spinbutton": [
+      [],
+      "t Two roles"
+     ],
+     "link": [
+      [
+       "Two roles"
+      ],
+      "t Two roles"
+     ],
+     "radio": [
+      [],
+      "t Two roles"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "explicit-role-blank",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "role": "   "
+       },
+       "Blank role"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button role=\" \"> Blank role </button>",
+    "text_40": "<title> t <button role=\" \"> Blank role …",
+    "semantics": {
+     "null": [
+      [],
+      "t Blank role"
+     ],
+     "button": [
+      [
+       "Blank role"
+      ],
+      "t Blank role"
+     ],
+     "BUTTON": [
+      [
+       "Blank role"
+      ],
+      "t Blank role"
+     ],
+     "checkbox": [
+      [],
+      "t Blank role"
+     ],
+     "textbox": [
+      [],
+      "t Blank role"
+     ],
+     "combobox": [
+      [],
+      "t Blank role"
+     ],
+     "listbox": [
+      [],
+      "t Blank role"
+     ],
+     "searchbox": [
+      [],
+      "t Blank role"
+     ],
+     "spinbutton": [
+      [],
+      "t Blank role"
+     ],
+     "link": [
+      [],
+      "t Blank role"
+     ],
+     "radio": [
+      [],
+      "t Blank role"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "checkbox-input",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "checkbox",
+        "aria-label": "Accept"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"Accept\" type=\"checkbox\"> </input>",
+    "text_40": "<title> t <input aria-label=\"Accept\"… <…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [
+       "Accept"
+      ],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "spoof-markup",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "P",
+       {},
+       "<button>Fake</button>"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <p> <button>Fake</button>",
+    "text_40": "<title> t <p> <button>Fake</button>",
+    "semantics": {
+     "null": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "button": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "BUTTON": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "checkbox": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "textbox": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "combobox": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "listbox": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "searchbox": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "spinbutton": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "link": [
+      [],
+      "t <button>Fake</button>"
+     ],
+     "radio": [
+      [],
+      "t <button>Fake</button>"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-number",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "number",
+        "aria-label": "Quantity"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"Quantity\" type=\"number\"> </input>",
+    "text_40": "<title> t <input aria-label=\"Quantity\"…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [
+       "Quantity"
+      ],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-search",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "search",
+        "aria-label": "Query"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"Query\" type=\"search\"> </input>",
+    "text_40": "<title> t <input aria-label=\"Query\"… </…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [
+       "Query"
+      ],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-password",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "password",
+        "aria-label": "Password"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"Password\" type=\"password\"> </input>",
+    "text_40": "<title> t <input aria-label=\"Password\"…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-none-type",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": null,
+        "aria-label": "None"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"None\"> </input>",
+    "text_40": "<title> t <input aria-label=\"None\"> </i…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-list-type",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": [
+         "text"
+        ],
+        "aria-label": "List"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"List\"> </input>",
+    "text_40": "<title> t <input aria-label=\"List\"> </i…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-default",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "aria-label": "Default"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"Default\"> </input>",
+    "text_40": "<title> t <input aria-label=\"Default\"> …",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [
+       "Default"
+      ],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-submit-value",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "submit",
+        "value": "Send now"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input type=\"submit\"> </input>",
+    "text_40": "<title> t <input type=\"submit\"> </input>",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [
+       "Send now"
+      ],
+      "t"
+     ],
+     "BUTTON": [
+      [
+       "Send now"
+      ],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-image",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "image",
+        "aria-label": "Img"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"Img\" type=\"image\"> </input>",
+    "text_40": "<title> t <input aria-label=\"Img\"… </in…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [
+       "Img"
+      ],
+      "t"
+     ],
+     "BUTTON": [
+      [
+       "Img"
+      ],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "input-radio",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "radio",
+        "aria-label": "R"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"R\" type=\"radio\"> </input>",
+    "text_40": "<title> t <input aria-label=\"R\"… </inpu…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [
+       "R"
+      ],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "select-plain",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "SELECT",
+       {
+        "aria-label": "Country"
+       },
+       [
+        "OPTION",
+        {},
+        "LT"
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <select aria-label=\"Country\"> <option> LT",
+    "text_40": "<title> t <select aria-label=\"Country\">",
+    "semantics": {
+     "null": [
+      [],
+      "t LT"
+     ],
+     "button": [
+      [],
+      "t LT"
+     ],
+     "BUTTON": [
+      [],
+      "t LT"
+     ],
+     "checkbox": [
+      [],
+      "t LT"
+     ],
+     "textbox": [
+      [],
+      "t LT"
+     ],
+     "combobox": [
+      [
+       "Country"
+      ],
+      "t LT"
+     ],
+     "listbox": [
+      [],
+      "t LT"
+     ],
+     "searchbox": [
+      [],
+      "t LT"
+     ],
+     "spinbutton": [
+      [],
+      "t LT"
+     ],
+     "link": [
+      [],
+      "t LT"
+     ],
+     "radio": [
+      [],
+      "t LT"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "select-multiple",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "SELECT",
+       {
+        "multiple": "",
+        "aria-label": "Countries"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <select aria-label=\"Countries\">",
+    "text_40": "<title> t <select aria-label=\"Countries…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [
+       "Countries"
+      ],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "select-size-0",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "SELECT",
+       {
+        "size": "2",
+        "aria-label": "Sized"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <select aria-label=\"Sized\">",
+    "text_40": "<title> t <select aria-label=\"Sized\">",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [
+       "Sized"
+      ],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "select-size-1",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "SELECT",
+       {
+        "size": " 3 ",
+        "aria-label": "Sized"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <select aria-label=\"Sized\">",
+    "text_40": "<title> t <select aria-label=\"Sized\">",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [
+       "Sized"
+      ],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "select-size-3",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "SELECT",
+       {
+        "size": "x",
+        "aria-label": "Sized"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <select aria-label=\"Sized\">",
+    "text_40": "<title> t <select aria-label=\"Sized\">",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [
+       "Sized"
+      ],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "select-size-10",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "SELECT",
+       {
+        "size": "1",
+        "aria-label": "Sized"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <select aria-label=\"Sized\">",
+    "text_40": "<title> t <select aria-label=\"Sized\">",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [
+       "Sized"
+      ],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "datalist",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "search",
+        "list": "suggestions",
+        "aria-label": "Query"
+       }
+      ],
+      [
+       "DATALIST",
+       {
+        "id": "suggestions"
+       },
+       [
+        "OPTION",
+        {
+         "value": "One"
+        },
+        "One"
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"Query\" type=\"search\"> </input> <datalist id=\"suggestions\"> <option> One",
+    "text_40": "<title> t <input aria-label=\"Query\"… </…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [],
+      "t"
+     ],
+     "combobox": [
+      [
+       "Query"
+      ],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "datalist-missing",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "INPUT",
+       {
+        "type": "text",
+        "list": "nope",
+        "aria-label": "Query"
+       }
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <input aria-label=\"Query\" type=\"text\"> </input>",
+    "text_40": "<title> t <input aria-label=\"Query\"… </…",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [
+       "Query"
+      ],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "link",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "A",
+       {
+        "href": "/x"
+       },
+       "Go"
+      ],
+      [
+       "A",
+       {},
+       "No href"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <a> Go </a> <a> No href </a>",
+    "text_40": "<title> t <a> Go </a> <a> No href </a>",
+    "semantics": {
+     "null": [
+      [],
+      "t Go No href"
+     ],
+     "button": [
+      [],
+      "t Go No href"
+     ],
+     "BUTTON": [
+      [],
+      "t Go No href"
+     ],
+     "checkbox": [
+      [],
+      "t Go No href"
+     ],
+     "textbox": [
+      [],
+      "t Go No href"
+     ],
+     "combobox": [
+      [],
+      "t Go No href"
+     ],
+     "listbox": [
+      [],
+      "t Go No href"
+     ],
+     "searchbox": [
+      [],
+      "t Go No href"
+     ],
+     "spinbutton": [
+      [],
+      "t Go No href"
+     ],
+     "link": [
+      [
+       "Go"
+      ],
+      "t Go No href"
+     ],
+     "radio": [
+      [],
+      "t Go No href"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "textarea",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "TEXTAREA",
+       {
+        "aria-label": "Notes"
+       },
+       "typed text"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <textarea aria-label=\"Notes\">",
+    "text_40": "<title> t <textarea aria-label=\"Notes\">",
+    "semantics": {
+     "null": [
+      [],
+      "t"
+     ],
+     "button": [
+      [],
+      "t"
+     ],
+     "BUTTON": [
+      [],
+      "t"
+     ],
+     "checkbox": [
+      [],
+      "t"
+     ],
+     "textbox": [
+      [
+       "Notes"
+      ],
+      "t"
+     ],
+     "combobox": [
+      [],
+      "t"
+     ],
+     "listbox": [
+      [],
+      "t"
+     ],
+     "searchbox": [
+      [],
+      "t"
+     ],
+     "spinbutton": [
+      [],
+      "t"
+     ],
+     "link": [
+      [],
+      "t"
+     ],
+     "radio": [
+      [],
+      "t"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "skipped-tags",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "SCRIPT",
+       {},
+       "var x"
+      ],
+      [
+       "STYLE",
+       {},
+       "p{}"
+      ],
+      [
+       "NOSCRIPT",
+       {},
+       "ns"
+      ],
+      [
+       "P",
+       {},
+       "kept"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <p> kept",
+    "text_40": "<title> t <p> kept",
+    "semantics": {
+     "null": [
+      [],
+      "t kept"
+     ],
+     "button": [
+      [],
+      "t kept"
+     ],
+     "BUTTON": [
+      [],
+      "t kept"
+     ],
+     "checkbox": [
+      [],
+      "t kept"
+     ],
+     "textbox": [
+      [],
+      "t kept"
+     ],
+     "combobox": [
+      [],
+      "t kept"
+     ],
+     "listbox": [
+      [],
+      "t kept"
+     ],
+     "searchbox": [
+      [],
+      "t kept"
+     ],
+     "spinbutton": [
+      [],
+      "t kept"
+     ],
+     "link": [
+      [],
+      "t kept"
+     ],
+     "radio": [
+      [],
+      "t kept"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "whitespace",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "P",
+       {},
+       "a  b\u001c cd﻿e"
+      ],
+      [
+       "P",
+       {},
+       "   "
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <p> a b cde <p>",
+    "text_40": "<title> t <p> a b cde <p>",
+    "semantics": {
+     "null": [
+      [],
+      "t a b cde"
+     ],
+     "button": [
+      [],
+      "t a b cde"
+     ],
+     "BUTTON": [
+      [],
+      "t a b cde"
+     ],
+     "checkbox": [
+      [],
+      "t a b cde"
+     ],
+     "textbox": [
+      [],
+      "t a b cde"
+     ],
+     "combobox": [
+      [],
+      "t a b cde"
+     ],
+     "listbox": [
+      [],
+      "t a b cde"
+     ],
+     "searchbox": [
+      [],
+      "t a b cde"
+     ],
+     "spinbutton": [
+      [],
+      "t a b cde"
+     ],
+     "link": [
+      [],
+      "t a b cde"
+     ],
+     "radio": [
+      [],
+      "t a b cde"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "secrets",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "P",
+       {},
+       "password=hunter2 token: abc"
+      ],
+      [
+       "BUTTON",
+       {
+        "aria-label": "api_key=sk-12345678901234567890"
+       },
+       "x"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <p> password=<redacted>",
+    "text_40": "<title> t <p> password=<redacted>",
+    "semantics": {
+     "null": [
+      [],
+      "t password=<redacted>"
+     ],
+     "button": [
+      [
+       "api_key=<redacted>"
+      ],
+      "t password=<redacted>"
+     ],
+     "BUTTON": [
+      [
+       "api_key=<redacted>"
+      ],
+      "t password=<redacted>"
+     ],
+     "checkbox": [
+      [],
+      "t password=<redacted>"
+     ],
+     "textbox": [
+      [],
+      "t password=<redacted>"
+     ],
+     "combobox": [
+      [],
+      "t password=<redacted>"
+     ],
+     "listbox": [
+      [],
+      "t password=<redacted>"
+     ],
+     "searchbox": [
+      [],
+      "t password=<redacted>"
+     ],
+     "spinbutton": [
+      [],
+      "t password=<redacted>"
+     ],
+     "link": [
+      [],
+      "t password=<redacted>"
+     ],
+     "radio": [
+      [],
+      "t password=<redacted>"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "attributes",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DIV",
+       {
+        "role": "region",
+        "aria-label": "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+        "data-testid": "tid",
+        "id": "i",
+        "name": "n",
+        "type": "t",
+        "class": "c"
+       },
+       "body text"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <div role=\"region\" aria-label=\"LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL…\" data-testid=\"tid\" id=\"i\" name=\"n\" type=\"t\"> body text",
+    "text_40": "<title> t <div role=\"region\"… body text",
+    "semantics": {
+     "null": [
+      [],
+      "t body text"
+     ],
+     "button": [
+      [],
+      "t body text"
+     ],
+     "BUTTON": [
+      [],
+      "t body text"
+     ],
+     "checkbox": [
+      [],
+      "t body text"
+     ],
+     "textbox": [
+      [],
+      "t body text"
+     ],
+     "combobox": [
+      [],
+      "t body text"
+     ],
+     "listbox": [
+      [],
+      "t body text"
+     ],
+     "searchbox": [
+      [],
+      "t body text"
+     ],
+     "spinbutton": [
+      [],
+      "t body text"
+     ],
+     "link": [
+      [],
+      "t body text"
+     ],
+     "radio": [
+      [],
+      "t body text"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "interactive-role",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DIV",
+       {
+        "role": "textbox"
+       },
+       "editable"
+      ],
+      [
+       "SPAN",
+       {
+        "role": "link"
+       },
+       "l"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <div role=\"textbox\"> editable </div> <span role=\"link\"> l </span>",
+    "text_40": "<title> t <div role=\"textbox\"> editable",
+    "semantics": {
+     "null": [
+      [],
+      "t editable l"
+     ],
+     "button": [
+      [],
+      "t editable l"
+     ],
+     "BUTTON": [
+      [],
+      "t editable l"
+     ],
+     "checkbox": [
+      [],
+      "t editable l"
+     ],
+     "textbox": [
+      [
+       "editable"
+      ],
+      "t editable l"
+     ],
+     "combobox": [
+      [],
+      "t editable l"
+     ],
+     "listbox": [
+      [],
+      "t editable l"
+     ],
+     "searchbox": [
+      [],
+      "t editable l"
+     ],
+     "spinbutton": [
+      [],
+      "t editable l"
+     ],
+     "link": [
+      [
+       "l"
+      ],
+      "t editable l"
+     ],
+     "radio": [
+      [],
+      "t editable l"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "role-list-on-div",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DIV",
+       {
+        "role": [
+         "button"
+        ]
+       },
+       "listed role"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <div> listed role",
+    "text_40": "<title> t <div> listed role",
+    "semantics": {
+     "null": [
+      [],
+      "t listed role"
+     ],
+     "button": [
+      [],
+      "t listed role"
+     ],
+     "BUTTON": [
+      [],
+      "t listed role"
+     ],
+     "checkbox": [
+      [],
+      "t listed role"
+     ],
+     "textbox": [
+      [],
+      "t listed role"
+     ],
+     "combobox": [
+      [],
+      "t listed role"
+     ],
+     "listbox": [
+      [],
+      "t listed role"
+     ],
+     "searchbox": [
+      [],
+      "t listed role"
+     ],
+     "spinbutton": [
+      [],
+      "t listed role"
+     ],
+     "link": [
+      [],
+      "t listed role"
+     ],
+     "radio": [
+      [],
+      "t listed role"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "role-list-on-button",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {
+        "role": [
+         "button"
+        ]
+       },
+       "listed role"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> listed role </button>",
+    "text_40": "<title> t <button> listed role </button>",
+    "semantics": {
+     "null": [
+      [],
+      "t listed role"
+     ],
+     "button": [
+      [
+       "listed role"
+      ],
+      "t listed role"
+     ],
+     "BUTTON": [
+      [
+       "listed role"
+      ],
+      "t listed role"
+     ],
+     "checkbox": [
+      [],
+      "t listed role"
+     ],
+     "textbox": [
+      [],
+      "t listed role"
+     ],
+     "combobox": [
+      [],
+      "t listed role"
+     ],
+     "listbox": [
+      [],
+      "t listed role"
+     ],
+     "searchbox": [
+      [],
+      "t listed role"
+     ],
+     "spinbutton": [
+      [],
+      "t listed role"
+     ],
+     "link": [
+      [],
+      "t listed role"
+     ],
+     "radio": [
+      [],
+      "t listed role"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "many-candidates",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "BUTTON",
+       {},
+       "b0"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b1"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b2"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b3"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b4"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b5"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b6"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b7"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b8"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b9"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b10"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b11"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b12"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b13"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b14"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b15"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b16"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b17"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b18"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b19"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b20"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b21"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b22"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b23"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b24"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b25"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b26"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b27"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b28"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b29"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b30"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b31"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b32"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b33"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b34"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b35"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b36"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b37"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b38"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b39"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b40"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b41"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b42"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b43"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b44"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b45"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b46"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b47"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b48"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b49"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b50"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b51"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b52"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b53"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b54"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b55"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b56"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b57"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b58"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b59"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b60"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b61"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b62"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b63"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b64"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b65"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b66"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b67"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b68"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b69"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b70"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b71"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b72"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b73"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b74"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b75"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b76"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b77"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b78"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b79"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b80"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b81"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b82"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b83"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b84"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b85"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b86"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b87"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b88"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b89"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b90"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b91"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b92"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b93"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b94"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b95"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b96"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b97"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b98"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b99"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b100"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b101"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b102"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b103"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b104"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b105"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b106"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b107"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b108"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b109"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b110"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b111"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b112"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b113"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b114"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b115"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b116"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b117"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b118"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b119"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b120"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b121"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b122"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b123"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b124"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b125"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b126"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b127"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b128"
+      ],
+      [
+       "BUTTON",
+       {},
+       "b129"
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <button> b0 </button> <button> b1 </button> <button> b2 </button> <button> b3 </button> <button> b4 </button> <button> b5 </button> <button> b6 </button> <button> b7 </button> <button> b8 </button> <button> b9 </button> <button> b10 </button> <button> b11 </button> <button> b12 </button> <button> b13 </button> <button> b14 </button> <button> b15 </button> <button> b16 </button> <button> b17 </button> <button> b18 </button> <button> b19 </button> <button> b20 </button> <button> b21 </button> <button> b22 </button> <button> b23 </button> <button> b24 </button> <button> b25 </button> <button> b26 </button> <button> b27 </button> <button> b28 </button> <button> b29 </button> <button> b30 </button> <button> b31 </button> <button> b32 </button> <button> b33 </button> <button> b34 </button> <button> b35 </button> <button> b36 </button> <button> b37 </button> <button> b38 </button> <button> b39 </button> <button> b40 </button> <button> b41 </button> <button> b42 </button> <button> b43 </button> <button> b44 </button> <button> b45 </button> <button> b46 </button> <button> b47 </button> <button> b48 </button> <button> b49 </button> <button> b50 </button> <button> b51 </button> <button> b52 </button> <button> b53 </button> <button> b54 </button> <button> b55 </button> <button> b56 </button> <button> b57 </button> <button> b58 </button> <button> b59 </button> <button> b60 </button> <button> b61 </button> <button> b62 </button> <button> b63 </button> <button> b64 </button> <button> b65 </button> <button> b66 </button> <button> b67 </button> <button> b68 </button> <button> b69 </button> <button> b70 </button> <button> b71 </button> <button> b72 </button> <button> b73 </button> <button> b74 </button> <button> b75 </button> <button> b76 </button> <button> b77 </button> <butt…",
+    "text_40": "<title> t <button> b0 </button> <button>",
+    "semantics": {
+     "null": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "button": [
+      [
+       "b0",
+       "b1",
+       "b2",
+       "b3",
+       "b4",
+       "b5",
+       "b6",
+       "b7",
+       "b8",
+       "b9",
+       "b10",
+       "b11",
+       "b12",
+       "b13",
+       "b14",
+       "b15",
+       "b16",
+       "b17",
+       "b18",
+       "b19",
+       "b20",
+       "b21",
+       "b22",
+       "b23",
+       "b24",
+       "b25",
+       "b26",
+       "b27",
+       "b28",
+       "b29",
+       "b30",
+       "b31",
+       "b32",
+       "b33",
+       "b34",
+       "b35",
+       "b36",
+       "b37",
+       "b38",
+       "b39",
+       "b40",
+       "b41",
+       "b42",
+       "b43",
+       "b44",
+       "b45",
+       "b46",
+       "b47",
+       "b48",
+       "b49",
+       "b50",
+       "b51",
+       "b52",
+       "b53",
+       "b54",
+       "b55",
+       "b56",
+       "b57",
+       "b58",
+       "b59",
+       "b60",
+       "b61",
+       "b62",
+       "b63",
+       "b64",
+       "b65",
+       "b66",
+       "b67",
+       "b68",
+       "b69",
+       "b70",
+       "b71",
+       "b72",
+       "b73",
+       "b74",
+       "b75",
+       "b76",
+       "b77",
+       "b78",
+       "b79",
+       "b80",
+       "b81",
+       "b82",
+       "b83",
+       "b84",
+       "b85",
+       "b86",
+       "b87",
+       "b88",
+       "b89",
+       "b90",
+       "b91",
+       "b92",
+       "b93",
+       "b94",
+       "b95",
+       "b96",
+       "b97",
+       "b98",
+       "b99"
+      ],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "BUTTON": [
+      [
+       "b0",
+       "b1",
+       "b2",
+       "b3",
+       "b4",
+       "b5",
+       "b6",
+       "b7",
+       "b8",
+       "b9",
+       "b10",
+       "b11",
+       "b12",
+       "b13",
+       "b14",
+       "b15",
+       "b16",
+       "b17",
+       "b18",
+       "b19",
+       "b20",
+       "b21",
+       "b22",
+       "b23",
+       "b24",
+       "b25",
+       "b26",
+       "b27",
+       "b28",
+       "b29",
+       "b30",
+       "b31",
+       "b32",
+       "b33",
+       "b34",
+       "b35",
+       "b36",
+       "b37",
+       "b38",
+       "b39",
+       "b40",
+       "b41",
+       "b42",
+       "b43",
+       "b44",
+       "b45",
+       "b46",
+       "b47",
+       "b48",
+       "b49",
+       "b50",
+       "b51",
+       "b52",
+       "b53",
+       "b54",
+       "b55",
+       "b56",
+       "b57",
+       "b58",
+       "b59",
+       "b60",
+       "b61",
+       "b62",
+       "b63",
+       "b64",
+       "b65",
+       "b66",
+       "b67",
+       "b68",
+       "b69",
+       "b70",
+       "b71",
+       "b72",
+       "b73",
+       "b74",
+       "b75",
+       "b76",
+       "b77",
+       "b78",
+       "b79",
+       "b80",
+       "b81",
+       "b82",
+       "b83",
+       "b84",
+       "b85",
+       "b86",
+       "b87",
+       "b88",
+       "b89",
+       "b90",
+       "b91",
+       "b92",
+       "b93",
+       "b94",
+       "b95",
+       "b96",
+       "b97",
+       "b98",
+       "b99"
+      ],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "checkbox": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "textbox": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "combobox": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "listbox": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "searchbox": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "spinbutton": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "link": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ],
+     "radio": [
+      [],
+      "t b0 b1 b2 b3 b4 b5 b6 b7 b8 b9 b10 b11 b12 b13 b14 b15 b16 b17 b18 b19 b20 b21 b22 b23 b24 b25 b26 b27 b28 b29 b30 b31 b32 b33 b34 b35 b36 b37 b38 b39 b40 b41 b42 b43 b44 b45 b46 b47 b48 b49 b50 b51 b52 b53 b54 b55 b56 b57 b58 b59 b60 b61 b62 b63 b64 b65 b66 b67 b68 b69 b70 b71 b72 b73 b74 b75 b76 b77 b78 b79 b80 b81 b82 b83 b84 b85 b86 b87 b88 b89 b90 b91 b92 b93 b94 b95 b96 b97 b98 b99 b100 b101 b102 b103 b104 b105 b106 b107 b108 b109 b110 b111 b112 b113 b114 b115 b116 b117 b118 b119 b120 b121 b122 b123 b124 b125 b126 b127 b128 b129"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "long-visible",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ],
+      [
+       "P",
+       {},
+       "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word <p> word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… <p>",
+    "text_40": "<title> t <p> word word word word word…",
+    "semantics": {
+     "null": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "button": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "BUTTON": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "checkbox": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "textbox": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "combobox": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "listbox": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "searchbox": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "spinbutton": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "link": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ],
+     "radio": [
+      [],
+      "t word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word… w…"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "non-element",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     5,
+     {
+      "a": 1
+     },
+     null,
+     "text",
+     [
+      "B",
+      "bold"
+     ],
+     []
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "text <b> bold",
+    "text_40": "text <b> bold",
+    "semantics": {
+     "null": [
+      [],
+      "text bold"
+     ],
+     "button": [
+      [],
+      "text bold"
+     ],
+     "BUTTON": [
+      [],
+      "text bold"
+     ],
+     "checkbox": [
+      [],
+      "text bold"
+     ],
+     "textbox": [
+      [],
+      "text bold"
+     ],
+     "combobox": [
+      [],
+      "text bold"
+     ],
+     "listbox": [
+      [],
+      "text bold"
+     ],
+     "searchbox": [
+      [],
+      "text bold"
+     ],
+     "spinbutton": [
+      [],
+      "text bold"
+     ],
+     "link": [
+      [],
+      "text bold"
+     ],
+     "radio": [
+      [],
+      "text bold"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "bare-string",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": "just text"
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "just text",
+    "text_40": "just text",
+    "semantics": {
+     "null": [
+      [],
+      "just text"
+     ],
+     "button": [
+      [],
+      "just text"
+     ],
+     "BUTTON": [
+      [],
+      "just text"
+     ],
+     "checkbox": [
+      [],
+      "just text"
+     ],
+     "textbox": [
+      [],
+      "just text"
+     ],
+     "combobox": [
+      [],
+      "just text"
+     ],
+     "listbox": [
+      [],
+      "just text"
+     ],
+     "searchbox": [
+      [],
+      "just text"
+     ],
+     "spinbutton": [
+      [],
+      "just text"
+     ],
+     "link": [
+      [],
+      "just text"
+     ],
+     "radio": [
+      [],
+      "just text"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "attributes-not-dict",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "DIV",
+     "child",
+     [
+      "SPAN",
+      {
+       "aria-label": "z"
+      },
+      "span"
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<div> child <span aria-label=\"z\"> span",
+    "text_40": "<div> child <span aria-label=\"z\"> span",
+    "semantics": {
+     "null": [
+      [],
+      "child span"
+     ],
+     "button": [
+      [],
+      "child span"
+     ],
+     "BUTTON": [
+      [],
+      "child span"
+     ],
+     "checkbox": [
+      [],
+      "child span"
+     ],
+     "textbox": [
+      [],
+      "child span"
+     ],
+     "combobox": [
+      [],
+      "child span"
+     ],
+     "listbox": [
+      [],
+      "child span"
+     ],
+     "searchbox": [
+      [],
+      "child span"
+     ],
+     "spinbutton": [
+      [],
+      "child span"
+     ],
+     "link": [
+      [],
+      "child span"
+     ],
+     "radio": [
+      [],
+      "child span"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "tagless-reference-like",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     [
+      1
+     ],
+     [
+      "P",
+      {},
+      "after"
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<p> after",
+    "text_40": "<p> after",
+    "semantics": {
+     "null": [
+      [],
+      "after"
+     ],
+     "button": [
+      [],
+      "after"
+     ],
+     "BUTTON": [
+      [],
+      "after"
+     ],
+     "checkbox": [
+      [],
+      "after"
+     ],
+     "textbox": [
+      [],
+      "after"
+     ],
+     "combobox": [
+      [],
+      "after"
+     ],
+     "listbox": [
+      [],
+      "after"
+     ],
+     "searchbox": [
+      [],
+      "after"
+     ],
+     "spinbutton": [
+      [],
+      "after"
+     ],
+     "link": [
+      [],
+      "after"
+     ],
+     "radio": [
+      [],
+      "after"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "deep",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DIV",
+       {},
+       [
+        "DIV",
+        {},
+        [
+         "DIV",
+         {},
+         [
+          "DIV",
+          {},
+          [
+           "DIV",
+           {},
+           [
+            "DIV",
+            {},
+            [
+             "DIV",
+             {},
+             [
+              "DIV",
+              {},
+              [
+               "BUTTON",
+               {},
+               "deep"
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <div> <div> <div> <div> <div> <div> <div> <div> <button> deep </button>",
+    "text_40": "<title> t <div> <div> <div> <div> <div>",
+    "semantics": {
+     "null": [
+      [],
+      "t deep"
+     ],
+     "button": [
+      [
+       "deep"
+      ],
+      "t deep"
+     ],
+     "BUTTON": [
+      [
+       "deep"
+      ],
+      "t deep"
+     ],
+     "checkbox": [
+      [],
+      "t deep"
+     ],
+     "textbox": [
+      [],
+      "t deep"
+     ],
+     "combobox": [
+      [],
+      "t deep"
+     ],
+     "listbox": [
+      [],
+      "t deep"
+     ],
+     "searchbox": [
+      [],
+      "t deep"
+     ],
+     "spinbutton": [
+      [],
+      "t deep"
+     ],
+     "link": [
+      [],
+      "t deep"
+     ],
+     "radio": [
+      [],
+      "t deep"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "depth-63",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "DIV",
+     {},
+     [
+      "DIV",
+      {},
+      [
+       "DIV",
+       {},
+       [
+        "DIV",
+        {},
+        [
+         "DIV",
+         {},
+         [
+          "DIV",
+          {},
+          [
+           "DIV",
+           {},
+           [
+            "DIV",
+            {},
+            [
+             "DIV",
+             {},
+             [
+              "DIV",
+              {},
+              [
+               "DIV",
+               {},
+               [
+                "DIV",
+                {},
+                [
+                 "DIV",
+                 {},
+                 [
+                  "DIV",
+                  {},
+                  [
+                   "DIV",
+                   {},
+                   [
+                    "DIV",
+                    {},
+                    [
+                     "DIV",
+                     {},
+                     [
+                      "DIV",
+                      {},
+                      [
+                       "DIV",
+                       {},
+                       [
+                        "DIV",
+                        {},
+                        [
+                         "DIV",
+                         {},
+                         [
+                          "DIV",
+                          {},
+                          [
+                           "DIV",
+                           {},
+                           [
+                            "DIV",
+                            {},
+                            [
+                             "DIV",
+                             {},
+                             [
+                              "DIV",
+                              {},
+                              [
+                               "DIV",
+                               {},
+                               [
+                                "DIV",
+                                {},
+                                [
+                                 "DIV",
+                                 {},
+                                 [
+                                  "DIV",
+                                  {},
+                                  [
+                                   "DIV",
+                                   {},
+                                   [
+                                    "DIV",
+                                    {},
+                                    [
+                                     "DIV",
+                                     {},
+                                     [
+                                      "DIV",
+                                      {},
+                                      [
+                                       "DIV",
+                                       {},
+                                       [
+                                        "DIV",
+                                        {},
+                                        [
+                                         "DIV",
+                                         {},
+                                         [
+                                          "DIV",
+                                          {},
+                                          [
+                                           "DIV",
+                                           {},
+                                           [
+                                            "DIV",
+                                            {},
+                                            [
+                                             "DIV",
+                                             {},
+                                             [
+                                              "DIV",
+                                              {},
+                                              [
+                                               "DIV",
+                                               {},
+                                               [
+                                                "DIV",
+                                                {},
+                                                [
+                                                 "DIV",
+                                                 {},
+                                                 [
+                                                  "DIV",
+                                                  {},
+                                                  [
+                                                   "DIV",
+                                                   {},
+                                                   [
+                                                    "DIV",
+                                                    {},
+                                                    [
+                                                     "DIV",
+                                                     {},
+                                                     [
+                                                      "DIV",
+                                                      {},
+                                                      [
+                                                       "DIV",
+                                                       {},
+                                                       [
+                                                        "DIV",
+                                                        {},
+                                                        [
+                                                         "DIV",
+                                                         {},
+                                                         [
+                                                          "DIV",
+                                                          {},
+                                                          [
+                                                           "DIV",
+                                                           {},
+                                                           [
+                                                            "DIV",
+                                                            {},
+                                                            [
+                                                             "DIV",
+                                                             {},
+                                                             [
+                                                              "DIV",
+                                                              {},
+                                                              [
+                                                               "DIV",
+                                                               {},
+                                                               [
+                                                                "DIV",
+                                                                {},
+                                                                [
+                                                                 "DIV",
+                                                                 {},
+                                                                 [
+                                                                  "DIV",
+                                                                  {},
+                                                                  [
+                                                                   "DIV",
+                                                                   {},
+                                                                   [
+                                                                    "BUTTON",
+                                                                    {},
+                                                                    "depth-63"
+                                                                   ]
+                                                                  ]
+                                                                 ]
+                                                                ]
+                                                               ]
+                                                              ]
+                                                             ]
+                                                            ]
+                                                           ]
+                                                          ]
+                                                         ]
+                                                        ]
+                                                       ]
+                                                      ]
+                                                     ]
+                                                    ]
+                                                   ]
+                                                  ]
+                                                 ]
+                                                ]
+                                               ]
+                                              ]
+                                             ]
+                                            ]
+                                           ]
+                                          ]
+                                         ]
+                                        ]
+                                       ]
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ]
+                                ]
+                               ]
+                              ]
+                             ]
+                            ]
+                           ]
+                          ]
+                         ]
+                        ]
+                       ]
+                      ]
+                     ]
+                    ]
+                   ]
+                  ]
+                 ]
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <button> depth-63 </button>",
+    "text_40": "<div> <div> <div> <div> <div> <div> <di…",
+    "semantics": {
+     "null": [
+      [],
+      "depth-63"
+     ],
+     "button": [
+      [
+       "depth-63"
+      ],
+      "depth-63"
+     ],
+     "BUTTON": [
+      [
+       "depth-63"
+      ],
+      "depth-63"
+     ],
+     "checkbox": [
+      [],
+      "depth-63"
+     ],
+     "textbox": [
+      [],
+      "depth-63"
+     ],
+     "combobox": [
+      [],
+      "depth-63"
+     ],
+     "listbox": [
+      [],
+      "depth-63"
+     ],
+     "searchbox": [
+      [],
+      "depth-63"
+     ],
+     "spinbutton": [
+      [],
+      "depth-63"
+     ],
+     "link": [
+      [],
+      "depth-63"
+     ],
+     "radio": [
+      [],
+      "depth-63"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "depth-70",
+  "snapshots": [
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0,
+    "html": [
+     "DIV",
+     {},
+     [
+      "DIV",
+      {},
+      [
+       "DIV",
+       {},
+       [
+        "DIV",
+        {},
+        [
+         "DIV",
+         {},
+         [
+          "DIV",
+          {},
+          [
+           "DIV",
+           {},
+           [
+            "DIV",
+            {},
+            [
+             "DIV",
+             {},
+             [
+              "DIV",
+              {},
+              [
+               "DIV",
+               {},
+               [
+                "DIV",
+                {},
+                [
+                 "DIV",
+                 {},
+                 [
+                  "DIV",
+                  {},
+                  [
+                   "DIV",
+                   {},
+                   [
+                    "DIV",
+                    {},
+                    [
+                     "DIV",
+                     {},
+                     [
+                      "DIV",
+                      {},
+                      [
+                       "DIV",
+                       {},
+                       [
+                        "DIV",
+                        {},
+                        [
+                         "DIV",
+                         {},
+                         [
+                          "DIV",
+                          {},
+                          [
+                           "DIV",
+                           {},
+                           [
+                            "DIV",
+                            {},
+                            [
+                             "DIV",
+                             {},
+                             [
+                              "DIV",
+                              {},
+                              [
+                               "DIV",
+                               {},
+                               [
+                                "DIV",
+                                {},
+                                [
+                                 "DIV",
+                                 {},
+                                 [
+                                  "DIV",
+                                  {},
+                                  [
+                                   "DIV",
+                                   {},
+                                   [
+                                    "DIV",
+                                    {},
+                                    [
+                                     "DIV",
+                                     {},
+                                     [
+                                      "DIV",
+                                      {},
+                                      [
+                                       "DIV",
+                                       {},
+                                       [
+                                        "DIV",
+                                        {},
+                                        [
+                                         "DIV",
+                                         {},
+                                         [
+                                          "DIV",
+                                          {},
+                                          [
+                                           "DIV",
+                                           {},
+                                           [
+                                            "DIV",
+                                            {},
+                                            [
+                                             "DIV",
+                                             {},
+                                             [
+                                              "DIV",
+                                              {},
+                                              [
+                                               "DIV",
+                                               {},
+                                               [
+                                                "DIV",
+                                                {},
+                                                [
+                                                 "DIV",
+                                                 {},
+                                                 [
+                                                  "DIV",
+                                                  {},
+                                                  [
+                                                   "DIV",
+                                                   {},
+                                                   [
+                                                    "DIV",
+                                                    {},
+                                                    [
+                                                     "DIV",
+                                                     {},
+                                                     [
+                                                      "DIV",
+                                                      {},
+                                                      [
+                                                       "DIV",
+                                                       {},
+                                                       [
+                                                        "DIV",
+                                                        {},
+                                                        [
+                                                         "DIV",
+                                                         {},
+                                                         [
+                                                          "DIV",
+                                                          {},
+                                                          [
+                                                           "DIV",
+                                                           {},
+                                                           [
+                                                            "DIV",
+                                                            {},
+                                                            [
+                                                             "DIV",
+                                                             {},
+                                                             [
+                                                              "DIV",
+                                                              {},
+                                                              [
+                                                               "DIV",
+                                                               {},
+                                                               [
+                                                                "DIV",
+                                                                {},
+                                                                [
+                                                                 "DIV",
+                                                                 {},
+                                                                 [
+                                                                  "DIV",
+                                                                  {},
+                                                                  [
+                                                                   "DIV",
+                                                                   {},
+                                                                   [
+                                                                    "DIV",
+                                                                    {},
+                                                                    [
+                                                                     "DIV",
+                                                                     {},
+                                                                     [
+                                                                      "DIV",
+                                                                      {},
+                                                                      [
+                                                                       "DIV",
+                                                                       {},
+                                                                       [
+                                                                        "DIV",
+                                                                        {},
+                                                                        [
+                                                                         "DIV",
+                                                                         {},
+                                                                         [
+                                                                          "DIV",
+                                                                          {},
+                                                                          [
+                                                                           "BUTTON",
+                                                                           {},
+                                                                           "depth-70"
+                                                                          ]
+                                                                         ]
+                                                                        ]
+                                                                       ]
+                                                                      ]
+                                                                     ]
+                                                                    ]
+                                                                   ]
+                                                                  ]
+                                                                 ]
+                                                                ]
+                                                               ]
+                                                              ]
+                                                             ]
+                                                            ]
+                                                           ]
+                                                          ]
+                                                         ]
+                                                        ]
+                                                       ]
+                                                      ]
+                                                     ]
+                                                    ]
+                                                   ]
+                                                  ]
+                                                 ]
+                                                ]
+                                               ]
+                                              ]
+                                             ]
+                                            ]
+                                           ]
+                                          ]
+                                         ]
+                                        ]
+                                       ]
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ]
+                                ]
+                               ]
+                              ]
+                             ]
+                            ]
+                           ]
+                          ]
+                         ]
+                        ]
+                       ]
+                      ]
+                     ]
+                    ]
+                   ]
+                  ]
+                 ]
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div> <div>",
+    "text_40": "<div> <div> <div> <div> <div> <div> <di…",
+    "semantics": {
+     "null": [
+      [],
+      ""
+     ],
+     "button": [
+      [],
+      ""
+     ],
+     "BUTTON": [
+      [],
+      ""
+     ],
+     "checkbox": [
+      [],
+      ""
+     ],
+     "textbox": [
+      [],
+      ""
+     ],
+     "combobox": [
+      [],
+      ""
+     ],
+     "listbox": [
+      [],
+      ""
+     ],
+     "searchbox": [
+      [],
+      ""
+     ],
+     "spinbutton": [
+      [],
+      ""
+     ],
+     "link": [
+      [],
+      ""
+     ],
+     "radio": [
+      [],
+      ""
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "name": "sequence",
+  "snapshots": [
+   {
+    "name": "before@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 1,
+    "html": [
+     "HTML",
+     {},
+     [
+      "HEAD",
+      {},
+      [
+       "TITLE",
+       {},
+       "t"
+      ]
+     ],
+     [
+      "BODY",
+      {},
+      [
+       "DATALIST",
+       {
+        "id": "cities"
+       },
+       [
+        "OPTION",
+        {},
+        "Vilnius"
+       ]
+      ],
+      [
+       "INPUT",
+       {
+        "type": "search",
+        "list": "cities",
+        "aria-label": "City"
+       }
+      ],
+      [
+       "BUTTON",
+       {},
+       "Search"
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "after@call@1",
+    "call_id": "call@1",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 2,
+    "html": [
+     [
+      1,
+      9
+     ]
+    ]
+   },
+   {
+    "name": "later",
+    "call_id": "call@2",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 3,
+    "html": [
+     "DIV",
+     {},
+     [
+      [
+       1,
+       0
+      ]
+     ],
+     [
+      [
+       2,
+       4
+      ]
+     ],
+     [
+      [
+       0,
+       0
+      ]
+     ],
+     [
+      [
+       -1,
+       0
+      ]
+     ],
+     [
+      [
+       9,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       999
+      ]
+     ],
+     [
+      [
+       1
+      ]
+     ],
+     [
+      [
+       true,
+       0
+      ]
+     ],
+     [
+      [
+       "1",
+       0
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "other-frame",
+    "call_id": "call@2",
+    "page_id": "page@1",
+    "frame_id": "frame@2",
+    "timestamp": 4,
+    "html": [
+     "DIV",
+     {},
+     [
+      [
+       1,
+       0
+      ]
+     ],
+     "frame two"
+    ]
+   },
+   {
+    "name": "no-ids",
+    "call_id": "call@3",
+    "page_id": "",
+    "frame_id": "",
+    "timestamp": 5,
+    "html": [
+     "DIV",
+     {},
+     [
+      [
+       0,
+       0
+      ]
+     ],
+     "unindexed"
+    ]
+   },
+   {
+    "name": null,
+    "call_id": "call@3",
+    "page_id": "page@1",
+    "frame_id": "frame@1",
+    "timestamp": 0.5,
+    "html": [
+     "P",
+     {},
+     "unnamed"
+    ]
+   },
+   {
+    "name": "popup",
+    "call_id": "call@1",
+    "page_id": "popup",
+    "frame_id": "frame@1",
+    "timestamp": 6,
+    "html": [
+     "P",
+     {},
+     "popup"
+    ]
+   }
+  ],
+  "results": [
+   {
+    "snapshot": 0,
+    "text_1800": "<title> t <datalist id=\"cities\"> <option> Vilnius <input aria-label=\"City\" type=\"search\"> </input> <button> Search </button>",
+    "text_40": "<title> t <datalist id=\"cities\"> <optio…",
+    "semantics": {
+     "null": [
+      [],
+      "t Search"
+     ],
+     "button": [
+      [
+       "Search"
+      ],
+      "t Search"
+     ],
+     "BUTTON": [
+      [
+       "Search"
+      ],
+      "t Search"
+     ],
+     "checkbox": [
+      [],
+      "t Search"
+     ],
+     "textbox": [
+      [],
+      "t Search"
+     ],
+     "combobox": [
+      [
+       "City"
+      ],
+      "t Search"
+     ],
+     "listbox": [
+      [],
+      "t Search"
+     ],
+     "searchbox": [
+      [],
+      "t Search"
+     ],
+     "spinbutton": [
+      [],
+      "t Search"
+     ],
+     "link": [
+      [],
+      "t Search"
+     ],
+     "radio": [
+      [],
+      "t Search"
+     ]
+    }
+   },
+   {
+    "snapshot": 1,
+    "text_1800": "<datalist id=\"cities\"> <option> Vilnius <input aria-label=\"City\" type=\"search\"> </input> <button> Search </button>",
+    "text_40": "<datalist id=\"cities\"> <option> Vilnius",
+    "semantics": {
+     "null": [
+      [],
+      "Search"
+     ],
+     "button": [
+      [
+       "Search"
+      ],
+      "Search"
+     ],
+     "BUTTON": [
+      [
+       "Search"
+      ],
+      "Search"
+     ],
+     "checkbox": [
+      [],
+      "Search"
+     ],
+     "textbox": [
+      [],
+      "Search"
+     ],
+     "combobox": [
+      [
+       "City"
+      ],
+      "Search"
+     ],
+     "listbox": [
+      [],
+      "Search"
+     ],
+     "searchbox": [
+      [],
+      "Search"
+     ],
+     "spinbutton": [
+      [],
+      "Search"
+     ],
+     "link": [
+      [],
+      "Search"
+     ],
+     "radio": [
+      [],
+      "Search"
+     ]
+    }
+   },
+   {
+    "snapshot": 2,
+    "text_1800": "<div> <option> Vilnius <div> <option> Vilnius",
+    "text_40": "<div> <option> Vilnius <div> <option> V…",
+    "semantics": {
+     "null": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "button": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "BUTTON": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "checkbox": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "textbox": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "combobox": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "listbox": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "searchbox": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "spinbutton": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "link": [
+      [],
+      "Vilnius Vilnius"
+     ],
+     "radio": [
+      [],
+      "Vilnius Vilnius"
+     ]
+    }
+   },
+   {
+    "snapshot": 3,
+    "text_1800": "<div> frame two",
+    "text_40": "<div> frame two",
+    "semantics": {
+     "null": [
+      [],
+      "frame two"
+     ],
+     "button": [
+      [],
+      "frame two"
+     ],
+     "BUTTON": [
+      [],
+      "frame two"
+     ],
+     "checkbox": [
+      [],
+      "frame two"
+     ],
+     "textbox": [
+      [],
+      "frame two"
+     ],
+     "combobox": [
+      [],
+      "frame two"
+     ],
+     "listbox": [
+      [],
+      "frame two"
+     ],
+     "searchbox": [
+      [],
+      "frame two"
+     ],
+     "spinbutton": [
+      [],
+      "frame two"
+     ],
+     "link": [
+      [],
+      "frame two"
+     ],
+     "radio": [
+      [],
+      "frame two"
+     ]
+    }
+   },
+   {
+    "snapshot": 4,
+    "text_1800": "<div> unindexed unindexed",
+    "text_40": "<div> unindexed unindexed",
+    "semantics": {
+     "null": [
+      [],
+      "unindexed unindexed"
+     ],
+     "button": [
+      [],
+      "unindexed unindexed"
+     ],
+     "BUTTON": [
+      [],
+      "unindexed unindexed"
+     ],
+     "checkbox": [
+      [],
+      "unindexed unindexed"
+     ],
+     "textbox": [
+      [],
+      "unindexed unindexed"
+     ],
+     "combobox": [
+      [],
+      "unindexed unindexed"
+     ],
+     "listbox": [
+      [],
+      "unindexed unindexed"
+     ],
+     "searchbox": [
+      [],
+      "unindexed unindexed"
+     ],
+     "spinbutton": [
+      [],
+      "unindexed unindexed"
+     ],
+     "link": [
+      [],
+      "unindexed unindexed"
+     ],
+     "radio": [
+      [],
+      "unindexed unindexed"
+     ]
+    }
+   },
+   {
+    "snapshot": 5,
+    "text_1800": "<p> unnamed",
+    "text_40": "<p> unnamed",
+    "semantics": {
+     "null": [
+      [],
+      "unnamed"
+     ],
+     "button": [
+      [],
+      "unnamed"
+     ],
+     "BUTTON": [
+      [],
+      "unnamed"
+     ],
+     "checkbox": [
+      [],
+      "unnamed"
+     ],
+     "textbox": [
+      [],
+      "unnamed"
+     ],
+     "combobox": [
+      [],
+      "unnamed"
+     ],
+     "listbox": [
+      [],
+      "unnamed"
+     ],
+     "searchbox": [
+      [],
+      "unnamed"
+     ],
+     "spinbutton": [
+      [],
+      "unnamed"
+     ],
+     "link": [
+      [],
+      "unnamed"
+     ],
+     "radio": [
+      [],
+      "unnamed"
+     ]
+    }
+   },
+   {
+    "snapshot": 6,
+    "text_1800": "<p> popup",
+    "text_40": "<p> popup",
+    "semantics": {
+     "null": [
+      [],
+      "popup"
+     ],
+     "button": [
+      [],
+      "popup"
+     ],
+     "BUTTON": [
+      [],
+      "popup"
+     ],
+     "checkbox": [
+      [],
+      "popup"
+     ],
+     "textbox": [
+      [],
+      "popup"
+     ],
+     "combobox": [
+      [],
+      "popup"
+     ],
+     "listbox": [
+      [],
+      "popup"
+     ],
+     "searchbox": [
+      [],
+      "popup"
+     ],
+     "spinbutton": [
+      [],
+      "popup"
+     ],
+     "link": [
+      [],
+      "popup"
+     ],
+     "radio": [
+      [],
+      "popup"
+     ]
+    }
+   }
+  ],
+  "actions": [
+   {
+    "action": {
+     "call_id": "call@1",
+     "start_time": 0,
+     "end_time": 0,
+     "title": null,
+     "class_name": "",
+     "method": "",
+     "params": {},
+     "step_id": null,
+     "parent_id": null,
+     "group": null,
+     "page_id": null,
+     "before_snapshot": null,
+     "input_snapshot": null,
+     "after_snapshot": null,
+     "point": null,
+     "error": null,
+     "logs": [],
+     "stack": [],
+     "runner_category": null
+    },
+    "for_action": [
+     0,
+     1,
+     6
+    ],
+    "recency": [
+     [
+      0,
+      1,
+      "before@call@1"
+     ],
+     [
+      0,
+      2,
+      "after@call@1"
+     ],
+     [
+      0,
+      3,
+      "later"
+     ],
+     [
+      0,
+      4,
+      "other-frame"
+     ],
+     [
+      0,
+      5,
+      "no-ids"
+     ],
+     [
+      0,
+      0.5,
+      ""
+     ],
+     [
+      0,
+      6,
+      "popup"
+     ]
+    ]
+   },
+   {
+    "action": {
+     "call_id": "call@1",
+     "start_time": 0,
+     "end_time": 0,
+     "title": null,
+     "class_name": "",
+     "method": "",
+     "params": {},
+     "step_id": null,
+     "parent_id": null,
+     "group": null,
+     "page_id": "page@1",
+     "before_snapshot": "before@call@1",
+     "input_snapshot": null,
+     "after_snapshot": "after@call@1",
+     "point": null,
+     "error": null,
+     "logs": [],
+     "stack": [],
+     "runner_category": null
+    },
+    "for_action": [
+     1,
+     0
+    ],
+    "recency": [
+     [
+      1,
+      1,
+      "before@call@1"
+     ],
+     [
+      3,
+      2,
+      "after@call@1"
+     ],
+     [
+      0,
+      3,
+      "later"
+     ],
+     [
+      0,
+      4,
+      "other-frame"
+     ],
+     [
+      0,
+      5,
+      "no-ids"
+     ],
+     [
+      0,
+      0.5,
+      ""
+     ],
+     [
+      0,
+      6,
+      "popup"
+     ]
+    ]
+   },
+   {
+    "action": {
+     "call_id": "call@2",
+     "start_time": 0,
+     "end_time": 0,
+     "title": null,
+     "class_name": "",
+     "method": "",
+     "params": {},
+     "step_id": null,
+     "parent_id": null,
+     "group": null,
+     "page_id": null,
+     "before_snapshot": null,
+     "input_snapshot": "later",
+     "after_snapshot": "later",
+     "point": null,
+     "error": null,
+     "logs": [],
+     "stack": [],
+     "runner_category": null
+    },
+    "for_action": [
+     2,
+     3
+    ],
+    "recency": [
+     [
+      0,
+      1,
+      "before@call@1"
+     ],
+     [
+      0,
+      2,
+      "after@call@1"
+     ],
+     [
+      3,
+      3,
+      "later"
+     ],
+     [
+      0,
+      4,
+      "other-frame"
+     ],
+     [
+      0,
+      5,
+      "no-ids"
+     ],
+     [
+      0,
+      0.5,
+      ""
+     ],
+     [
+      0,
+      6,
+      "popup"
+     ]
+    ]
+   },
+   {
+    "action": {
+     "call_id": "call@3",
+     "start_time": 0,
+     "end_time": 0,
+     "title": null,
+     "class_name": "",
+     "method": "",
+     "params": {},
+     "step_id": null,
+     "parent_id": null,
+     "group": null,
+     "page_id": null,
+     "before_snapshot": null,
+     "input_snapshot": null,
+     "after_snapshot": null,
+     "point": null,
+     "error": null,
+     "logs": [],
+     "stack": [],
+     "runner_category": null
+    },
+    "for_action": [
+     5,
+     4
+    ],
+    "recency": [
+     [
+      0,
+      1,
+      "before@call@1"
+     ],
+     [
+      0,
+      2,
+      "after@call@1"
+     ],
+     [
+      0,
+      3,
+      "later"
+     ],
+     [
+      0,
+      4,
+      "other-frame"
+     ],
+     [
+      0,
+      5,
+      "no-ids"
+     ],
+     [
+      0,
+      0.5,
+      ""
+     ],
+     [
+      0,
+      6,
+      "popup"
+     ]
+    ]
+   },
+   {
+    "action": {
+     "call_id": "call@3",
+     "start_time": 0,
+     "end_time": 0,
+     "title": null,
+     "class_name": "",
+     "method": "",
+     "params": {},
+     "step_id": null,
+     "parent_id": null,
+     "group": null,
+     "page_id": null,
+     "before_snapshot": "later",
+     "input_snapshot": null,
+     "after_snapshot": null,
+     "point": null,
+     "error": null,
+     "logs": [],
+     "stack": [],
+     "runner_category": null
+    },
+    "for_action": [
+     5,
+     2,
+     4
+    ],
+    "recency": [
+     [
+      0,
+      1,
+      "before@call@1"
+     ],
+     [
+      0,
+      2,
+      "after@call@1"
+     ],
+     [
+      1,
+      3,
+      "later"
+     ],
+     [
+      0,
+      4,
+      "other-frame"
+     ],
+     [
+      0,
+      5,
+      "no-ids"
+     ],
+     [
+      0,
+      0.5,
+      ""
+     ],
+     [
+      0,
+      6,
+      "popup"
+     ]
+    ]
+   },
+   {
+    "action": {
+     "call_id": "missing",
+     "start_time": 0,
+     "end_time": 0,
+     "title": null,
+     "class_name": "",
+     "method": "",
+     "params": {},
+     "step_id": null,
+     "parent_id": null,
+     "group": null,
+     "page_id": null,
+     "before_snapshot": null,
+     "input_snapshot": "no-ids",
+     "after_snapshot": "popup",
+     "point": null,
+     "error": null,
+     "logs": [],
+     "stack": [],
+     "runner_category": null
+    },
+    "for_action": [
+     6,
+     4
+    ],
+    "recency": [
+     [
+      0,
+      1,
+      "before@call@1"
+     ],
+     [
+      0,
+      2,
+      "after@call@1"
+     ],
+     [
+      0,
+      3,
+      "later"
+     ],
+     [
+      0,
+      4,
+      "other-frame"
+     ],
+     [
+      2,
+      5,
+      "no-ids"
+     ],
+     [
+      0,
+      0.5,
+      ""
+     ],
+     [
+      3,
+      6,
+      "popup"
+     ]
+    ]
+   }
+  ]
+ }
+]

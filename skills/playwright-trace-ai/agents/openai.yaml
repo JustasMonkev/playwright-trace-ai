@@ -1,0 +1,4 @@
+interface:
+  display_name: "Playwright Trace AI"
+  short_description: "Diagnose and fix failed Playwright tests"
+  default_prompt: "Use $playwright-trace-ai to diagnose this failed Playwright test from its trace, fix the root cause, and verify the rerun."

@@ -1,0 +1,1403 @@
+{
+ "lexer": [
+  {
+   "source": "import a from './a';\nexport { b } from \"./b\";\nconst c = require('./c');\nconst d = await import('./d');",
+   "strip": "import a from './a';\nexport { b } from \"./b\";\nconst c = require('./c');\nconst d = await import('./d');",
+   "imports": [
+    "./a",
+    "./b",
+    "./c",
+    "./d"
+   ]
+  },
+  {
+   "source": "import './side-effect';\nimport type { T } from './types';\nexport * from './all';",
+   "strip": "import './side-effect';\nimport type { T } from './types';\nexport * from './all';",
+   "imports": [
+    "./side-effect",
+    "./types",
+    "./all"
+   ]
+  },
+  {
+   "source": "const r = require.resolve('./resolved');\nimport\n  x\nfrom\n  './spread';",
+   "strip": "const r = require.resolve('./resolved');\nimport\n  x\nfrom\n  './spread';",
+   "imports": [
+    "./resolved",
+    "./spread"
+   ]
+  },
+  {
+   "source": "// import './line-comment'\n/* import './block'\n import './still-block' */ import './after-block';",
+   "strip": "                          \n                   \n                           import './after-block';",
+   "imports": [
+    "./after-block"
+   ]
+  },
+  {
+   "source": "const s = 'import \"./in-single\"'; const d = \"import './in-double'\"; const t = `import './in-template'`;",
+   "strip": "const s = 'import \"./in-single\"'; const d = \"import './in-double'\"; const t = `import './in-template'`;",
+   "imports": []
+  },
+  {
+   "source": "const t = `${'x'} import './inside-template' ${y}`; import './real';",
+   "strip": "const t = `${'x'} import './inside-template' ${y}`; import './real';",
+   "imports": [
+    "./real"
+   ]
+  },
+  {
+   "source": "const re = /import\\s+'\\.\\/regex'/g; import './after-regex';",
+   "strip": "const re = /import\\s+'\\.\\/regex'/g; import './after-regex';",
+   "imports": [
+    "./after-regex"
+   ]
+  },
+  {
+   "source": "x = a / b; import './division'; y = c / d;",
+   "strip": "x = a / b; import './division'; y = c / d;",
+   "imports": [
+    "./division"
+   ]
+  },
+  {
+   "source": "if (ok) /import '.\\/control-regex'/.test(v); import './after-control';",
+   "strip": "if (ok) /import '.\\/control-regex'/.test(v); import './after-control';",
+   "imports": [
+    "./after-control"
+   ]
+  },
+  {
+   "source": "return /['\"]/.test(s) ? import('./dyn') : null;",
+   "strip": "return /['\"]/.test(s) ? import('./dyn') : null;",
+   "imports": [
+    "./dyn"
+   ]
+  },
+  {
+   "source": "const cls = /[/]import '.\\/class'/; import './after-class';",
+   "strip": "const cls = /[/]import '.\\/class'/; import './after-class';",
+   "imports": [
+    "./after-class"
+   ]
+  },
+  {
+   "source": "const el = <div className=\"x\">import './jsx-text'</div>; import './after-jsx';",
+   "strip": "const el = <div className=\"x\">import './jsx-text'</div>; import './after-jsx';",
+   "imports": [
+    "./after-jsx"
+   ]
+  },
+  {
+   "source": "const f = <>import './frag-text'</>; const g = <Foo.Bar>import './member'</Foo.Bar>;",
+   "strip": "const f = <>import './frag-text'</>; const g = <Foo.Bar>import './member'</Foo.Bar>;",
+   "imports": []
+  },
+  {
+   "source": "const self = <img src={a} />; import './after-self-closing';",
+   "strip": "const self = <img src={a} />; import './after-self-closing';",
+   "imports": [
+    "./after-self-closing"
+   ]
+  },
+  {
+   "source": "const n = <a><b>import './nested'</b>text</a>; import './after-nested';",
+   "strip": "const n = <a><b>import './nested'</b>text</a>; import './after-nested';",
+   "imports": [
+    "./after-nested"
+   ]
+  },
+  {
+   "source": "a < b; import './less-than'; c > d;",
+   "strip": "a < b; import './less-than'; c > d;",
+   "imports": [
+    "./less-than"
+   ]
+  },
+  {
+   "source": "#!/usr/bin/env node import './shebang'\nimport './after-shebang';",
+   "strip": "                                      \nimport './after-shebang';",
+   "imports": [
+    "./after-shebang"
+   ]
+  },
+  {
+   "source": "﻿#!/usr/bin/env node\nimport './bom-shebang';",
+   "strip": "                    \nimport './bom-shebang';",
+   "imports": [
+    "./bom-shebang"
+   ]
+  },
+  {
+   "source": "﻿import './bom';",
+   "strip": "﻿import './bom';",
+   "imports": [
+    "./bom"
+   ]
+  },
+  {
+   "source": "const emoji = '😀'; import './after-emoji'; // 😀 import './comment-emoji'",
+   "strip": "const emoji = '😀'; import './after-emoji';                               ",
+   "imports": [
+    "./after-emoji"
+   ]
+  },
+  {
+   "source": "/* 😀😀 */ import './after-astral-comment';",
+   "strip": "           import './after-astral-comment';",
+   "imports": [
+    "./after-astral-comment"
+   ]
+  },
+  {
+   "source": "const éimport = 1; éimport './unicode-boundary'; import './plain';",
+   "strip": "const éimport = 1; éimport './unicode-boundary'; import './plain';",
+   "imports": [
+    "./plain"
+   ]
+  },
+  {
+   "source": "importer('./not-import'); reimport './no'; import './yes';",
+   "strip": "importer('./not-import'); reimport './no'; import './yes';",
+   "imports": [
+    "./yes"
+   ]
+  },
+  {
+   "source": "export const x = 1; export { y } from './export-from'; export default from './weird';",
+   "strip": "export const x = 1; export { y } from './export-from'; export default from './weird';",
+   "imports": [
+    "./export-from",
+    "./weird"
+   ]
+  },
+  {
+   "source": "import a, {\n  b,\n  c,\n} from '../up/one';\nimport d from '../../up/two';",
+   "strip": "import a, {\n  b,\n  c,\n} from '../up/one';\nimport d from '../../up/two';",
+   "imports": [
+    "../up/one",
+    "../../up/two"
+   ]
+  },
+  {
+   "source": "const s = 'unterminated\nimport './after-newline-in-string';",
+   "strip": "const s = 'unterminated\nimport './after-newline-in-string';",
+   "imports": []
+  },
+  {
+   "source": "const t = `multi\nline\nimport './template-multiline'\n`; import './after';",
+   "strip": "const t = `multi\nline\nimport './template-multiline'\n`; import './after';",
+   "imports": [
+    "./after"
+   ]
+  },
+  {
+   "source": "a = b\n/import './regex-after-newline'/g.test(x); import './z';",
+   "strip": "a = b\n/import './regex-after-newline'/g.test(x); import './z';",
+   "imports": [
+    "./regex-after-newline",
+    "./z"
+   ]
+  },
+  {
+   "source": "for (const x of y) /import '.\\/for-regex'/.exec(x); import './after-for';",
+   "strip": "for (const x of y) /import '.\\/for-regex'/.exec(x); import './after-for';",
+   "imports": [
+    "./after-for"
+   ]
+  },
+  {
+   "source": "typeof /import '.\\/typeof-regex'/; import './after-typeof';",
+   "strip": "typeof /import '.\\/typeof-regex'/; import './after-typeof';",
+   "imports": [
+    "./after-typeof"
+   ]
+  },
+  {
+   "source": "x = y /* c */ / z; import './comment-division';",
+   "strip": "x = y         / z; import './comment-division';",
+   "imports": [
+    "./comment-division"
+   ]
+  },
+  {
+   "source": "import(\n  './multiline-dynamic'\n);",
+   "strip": "import(\n  './multiline-dynamic'\n);",
+   "imports": [
+    "./multiline-dynamic"
+   ]
+  },
+  {
+   "source": "require ( './spaced-require' ) ; require.resolve(\"./dq-resolve\")",
+   "strip": "require ( './spaced-require' ) ; require.resolve(\"./dq-resolve\")",
+   "imports": [
+    "./spaced-require",
+    "./dq-resolve"
+   ]
+  },
+  {
+   "source": "import {a} from './dup'; import {b} from './dup';",
+   "strip": "import {a} from './dup'; import {b} from './dup';",
+   "imports": [
+    "./dup"
+   ]
+  },
+  {
+   "source": "import x from \"./mixed';\nimport y from './ok';",
+   "strip": "import x from \"./mixed';\nimport y from './ok';",
+   "imports": []
+  },
+  {
+   "source": "const html = '<div>'; import './after-html-string';",
+   "strip": "const html = '<div>'; import './after-html-string';",
+   "imports": [
+    "./after-html-string"
+   ]
+  },
+  {
+   "source": "const t = <T,>(v: T) => v; import './generic-arrow';",
+   "strip": "const t = <T,>(v: T) => v; import './generic-arrow';",
+   "imports": [
+    "./generic-arrow"
+   ]
+  },
+  {
+   "source": "if (a <b) { import('./lt-ident') }",
+   "strip": "if (a <b) { import('./lt-ident') }",
+   "imports": [
+    "./lt-ident"
+   ]
+  },
+  {
+   "source": "const x = '\\'' + \"\\\"\"; import './escaped-quotes';",
+   "strip": "const x = '\\'' + \"\\\"\"; import './escaped-quotes';",
+   "imports": [
+    "./escaped-quotes"
+   ]
+  },
+  {
+   "source": "const r = /\\/import '.\\/escaped-slash'/; import './after-escaped';",
+   "strip": "const r = /\\/import '.\\/escaped-slash'/; import './after-escaped';",
+   "imports": [
+    "./after-escaped"
+   ]
+  },
+  {
+   "source": "label: /import '.\\/label-regex'/; import './after-label';",
+   "strip": "label: /import '.\\/label-regex'/; import './after-label';",
+   "imports": [
+    "./after-label"
+   ]
+  },
+  {
+   "source": "import a from './a.js';\nimport b from './b.mjs';\nimport c from './c.json';",
+   "strip": "import a from './a.js';\nimport b from './b.mjs';\nimport c from './c.json';",
+   "imports": [
+    "./a.js",
+    "./b.mjs",
+    "./c.json"
+   ]
+  },
+  {
+   "source": "export { a }\nfrom './newline-from';",
+   "strip": "export { a }\nfrom './newline-from';",
+   "imports": [
+    "./newline-from"
+   ]
+  },
+  {
+   "source": "const longClause = 1; import x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, y from './very-long';",
+   "strip": "const longClause = 1; import x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, x, y from './very-long';",
+   "imports": []
+  },
+  {
+   "source": "a　/ import './ideographic-space-before-slash' /;",
+   "strip": "a　/ import './ideographic-space-before-slash' /;",
+   "imports": [
+    "./ideographic-space-before-slash"
+   ]
+  },
+  {
+   "source": "case /import '.\\/case-regex'/: import './after-case';",
+   "strip": "case /import '.\\/case-regex'/: import './after-case';",
+   "imports": [
+    "./after-case"
+   ]
+  },
+  {
+   "source": "",
+   "strip": "",
+   "imports": []
+  },
+  {
+   "source": "/",
+   "strip": "/",
+   "imports": []
+  },
+  {
+   "source": "'",
+   "strip": "'",
+   "imports": []
+  },
+  {
+   "source": "`${",
+   "strip": "`${",
+   "imports": []
+  },
+  {
+   "source": "/* unterminated",
+   "strip": "               ",
+   "imports": []
+  },
+  {
+   "source": "x = </div>; import './closing-tag-first';",
+   "strip": "x = </div>; import './closing-tag-first';",
+   "imports": [
+    "./closing-tag-first"
+   ]
+  }
+ ],
+ "fixture_imports": [
+  {
+   "path": "irrelevant/private-notes.ts",
+   "imports": []
+  },
+  {
+   "path": "playwright.config.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/playwright.config.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/server.mjs",
+   "imports": [
+    "node:http"
+   ]
+  },
+  {
+   "path": "scenarios/src/fixtures.ts",
+   "imports": [
+    "@playwright/test",
+    "./pages"
+   ]
+  },
+  {
+   "path": "scenarios/src/pages.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/01-locator-typo.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/02-strict-mode.spec.ts",
+   "imports": [
+    "../src/fixtures"
+   ]
+  },
+  {
+   "path": "scenarios/tests/03-disabled.spec.ts",
+   "imports": [
+    "../src/fixtures"
+   ]
+  },
+  {
+   "path": "scenarios/tests/04-overlay.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/05-hidden.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/06-text-mismatch.spec.ts",
+   "imports": [
+    "../src/fixtures"
+   ]
+  },
+  {
+   "path": "scenarios/tests/07-visible.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/09-title.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/10-count.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/11-generic-expect.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/12-api-500.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/13-route-abort.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/14-page-error.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/16-conn-refused.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/17-goto-timeout.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/18-test-timeout.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/19-typeerror.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/20-fill-readonly.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/21-select-missing.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/22-iframe.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/23-poll.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/24-soft.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/25-fixture-fail.spec.ts",
+   "imports": [
+    "../src/fixtures"
+   ]
+  },
+  {
+   "path": "scenarios/tests/26-beforeeach.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/27-auth-redirect.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/28-api-401.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/29-request-404.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/30-dialog.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/32-upload-missing.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/33-redirect-loop.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/34-404-page.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/35-check-not-checkbox.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/36-popup.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/38-throw-custom.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/39-afterEach.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/40-evaluate-throw.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/41-flaky.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/43-join-422.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/44-cors.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/45-checkout-409.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/46-popup-closed.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/47-slow-report.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/48-iframe-label.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/49-forbidden.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "scenarios/tests/50-expired-session.spec.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "src/checkout-page.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "src/scenario.ts",
+   "imports": [
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "src/test.ts",
+   "imports": [
+    "@playwright/test",
+    "./checkout-page"
+   ]
+  },
+  {
+   "path": "tests/assertion.spec.ts",
+   "imports": [
+    "../src/scenario",
+    "../src/test"
+   ]
+  },
+  {
+   "path": "tests/auth.setup.ts",
+   "imports": [
+    "node:fs/promises",
+    "node:path",
+    "@playwright/test"
+   ]
+  },
+  {
+   "path": "tests/checkout.spec.ts",
+   "imports": [
+    "../src/scenario",
+    "../src/test"
+   ]
+  }
+ ],
+ "policy": [
+  {
+   "path": "tests/example.spec.ts",
+   "hard_denied": false,
+   "classify": "test",
+   "classify_test": "test",
+   "stack_seed_kind": "test"
+  },
+  {
+   "path": "src/checkout-page.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "src/test.ts",
+   "hard_denied": false,
+   "classify": "fixture",
+   "classify_test": "fixture",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "src/test.js",
+   "hard_denied": false,
+   "classify": "fixture",
+   "classify_test": "fixture",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "playwright.config.ts",
+   "hard_denied": false,
+   "classify": "config",
+   "classify_test": "config",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "PLAYWRIGHT.CONFIG.TS",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "tsconfig.base.json",
+   "hard_denied": false,
+   "classify": "config",
+   "classify_test": "config",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "package.json",
+   "hard_denied": false,
+   "classify": "package",
+   "classify_test": "package",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "Package.JSON",
+   "hard_denied": false,
+   "classify": "package",
+   "classify_test": "package",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "tests/auth.setup.ts",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": "setup"
+  },
+  {
+   "path": "global-setup.ts",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": "setup"
+  },
+  {
+   "path": "global.teardown.mjs",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": "setup"
+  },
+  {
+   "path": "setup.ts",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": "setup"
+  },
+  {
+   "path": "teardown.cjs",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": "setup"
+  },
+  {
+   "path": "auth.ts",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": "setup"
+  },
+  {
+   "path": "AUTH.TSX",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": "setup"
+  },
+  {
+   "path": "my-fixture.ts",
+   "hard_denied": false,
+   "classify": "fixture",
+   "classify_test": "fixture",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "fixtures/index.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "a.spec.backup.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "private.test.data.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "private.setup.backup.ts",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "x.Spec.TSX",
+   "hard_denied": false,
+   "classify": "test",
+   "classify_test": "test",
+   "stack_seed_kind": "test"
+  },
+  {
+   "path": "x.test.mjs",
+   "hard_denied": false,
+   "classify": "test",
+   "classify_test": "test",
+   "stack_seed_kind": "test"
+  },
+  {
+   "path": "x.test.cjsx",
+   "hard_denied": false,
+   "classify": "test",
+   "classify_test": "test",
+   "stack_seed_kind": "test"
+  },
+  {
+   "path": "x.spec.ts\n",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "auth\n",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "setup-helpers.ts",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "pre_auth.ts",
+   "hard_denied": false,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".env",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".env.local",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "secrets.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "auth.json",
+   "hard_denied": true,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "client_secret.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "serviceAccountKey.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "service-account-key.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "service_account.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "service_account_key.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "client-secret.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "clientSecret.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".aws/credentials",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".ssh/id_rsa",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".config/gcloud/application_default_credentials.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".config/rclone/rclone.conf",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".kube/config",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".docker/config.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "secrets.yaml",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "credentials.yml",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "credentials.toml",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "client_secret_123.apps.googleusercontent.com.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "service-account-prod.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "prod-secrets.yaml",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "app_credentials.yaml",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "appCredentials.yaml",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".secrets",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "auth.json.bak",
+   "hard_denied": true,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "user-auth.yaml.backup",
+   "hard_denied": true,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "storage-state.json.bak",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "storageState.json.old",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "global-setup.ts.bak",
+   "hard_denied": true,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".npmrc.bak",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".netrc.old",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "id_rsa.backup",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "credentials.json~",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "node_modules/x/index.js",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "dist/out.js",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "Build/x.ts",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "a/.git/config",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "key.pem",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "cert.P12",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "x.key",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "embedded/abc-def/index.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "/outside/project/.env.production",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "embedded/.env.production",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "authorization.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "oauth.json",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "user-auth.json",
+   "hard_denied": true,
+   "classify": "setup",
+   "classify_test": "setup",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "my.secret.ts",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "secretary.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "credentialing.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "storage_state.ts",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "file.tmp",
+   "hard_denied": true,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "README",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "a/b/",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "a//b",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "./a/./b",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "//net/share/x.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "///x.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "a/..",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "a/../b.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "..",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "x.",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": ".hidden",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "..ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "a.b.c",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "é.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "😀.spec.ts",
+   "hard_denied": false,
+   "classify": "test",
+   "classify_test": "test",
+   "stack_seed_kind": "test"
+  },
+  {
+   "path": "K.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  },
+  {
+   "path": "İnstall.ts",
+   "hard_denied": false,
+   "classify": "source",
+   "classify_test": "test",
+   "stack_seed_kind": null
+  }
+ ]
+}

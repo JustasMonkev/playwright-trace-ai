@@ -1,0 +1,93 @@
+{
+ "absolute": {
+  "error": "Unsafe ZIP member path: \"/test.trace\""
+ },
+ "backslash-dir": {
+  "title": "golden",
+  "actions": 1,
+  "error": "boom"
+ },
+ "bad-central-magic": {
+  "error": "Trace must be a valid ZIP archive"
+ },
+ "bad-crc": {
+  "error": "Bad CRC-32 in ZIP member \"test.trace\""
+ },
+ "bad-local-magic": {
+  "error": "Bad local file header in ZIP member \"test.trace\""
+ },
+ "bzip2-method": {
+  "error": "That compression method is not supported in ZIP member \"test.trace\""
+ },
+ "corrupt-extra": {
+  "error": "Trace must be a valid ZIP archive"
+ },
+ "deflate-corrupt": {
+  "error": "Invalid compressed data in ZIP member \"test.trace\""
+ },
+ "deflate-truncated": {
+  "error": "Invalid compressed data in ZIP member \"test.trace\""
+ },
+ "deflated": {
+  "title": "golden",
+  "actions": 1,
+  "error": "boom"
+ },
+ "drive": {
+  "error": "Unsafe ZIP member path: \"C:/test.trace\""
+ },
+ "duplicate": {
+  "error": "Duplicate ZIP member: test.trace"
+ },
+ "encrypted": {
+  "error": "Encrypted ZIP member is not supported: test.trace"
+ },
+ "forged-larger-size": {
+  "title": "golden",
+  "actions": 1,
+  "error": "boom"
+ },
+ "forged-smaller-size": {
+  "error": "Bad CRC-32 in ZIP member \"test.trace\""
+ },
+ "name-mismatch": {
+  "error": "Mismatched local file name in ZIP member \"test.trace\""
+ },
+ "no-trace-stream": {
+  "error": "Trace archive does not contain a .trace stream"
+ },
+ "not-a-zip": {
+  "error": "Trace must be a valid ZIP archive"
+ },
+ "overlap": {
+  "error": "Overlapping data (possible zip bomb) in ZIP member \"test.trace\""
+ },
+ "ratio-bomb": {
+  "error": "ZIP member compression ratio is too high: test.trace"
+ },
+ "stored": {
+  "title": "golden",
+  "actions": 1,
+  "error": "boom"
+ },
+ "symlink": {
+  "error": "Symlink ZIP member is not allowed: test.trace"
+ },
+ "traversal": {
+  "error": "Unsafe ZIP member path: \"../test.trace\""
+ },
+ "unsupported-method": {
+  "error": "That compression method is not supported in ZIP member \"test.trace\""
+ },
+ "utf8-name": {
+  "title": "golden",
+  "actions": 1,
+  "error": "boom"
+ },
+ "version-too-new": {
+  "error": "Unsupported ZIP version 6.4"
+ },
+ "zip64": {
+  "error": "ZIP64 trace archives are not supported"
+ }
+}

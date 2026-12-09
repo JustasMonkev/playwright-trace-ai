@@ -1,0 +1,1 @@
+{ "entry": ["src/bin.ts", "src/index.ts", "scripts/*.ts"], "project": ["src/**/*.ts", "tests/**/*.ts", "scripts/**/*.ts"], "ignore": ["tests/fixtures/**"] }

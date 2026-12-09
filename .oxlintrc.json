@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["import", "typescript", "promise", "vitest", "oxc"],
+  "categories": { "correctness": "error", "suspicious": "error" },
+  "ignorePatterns": ["dist/", "tests/fixtures/"],
+  "rules": {
+    "import/extensions": ["error", "ignorePackages", { "ts": "always" }],
+    "typescript/no-explicit-any": "error",
+    "typescript/no-floating-promises": "error",
+    "typescript/no-misused-promises": "error",
+    "typescript/no-non-null-assertion": "error",
+    "typescript/switch-exhaustiveness-check": "error",
+    "eqeqeq": "error",
+    "no-console": "error",
+    "no-unused-vars": ["error", { "args": "none" }],
+    "vitest/no-focused-tests": "error",
+    "vitest/no-identical-title": "error"
+  }
+}

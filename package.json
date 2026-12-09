@@ -1,0 +1,35 @@
+{
+  "name": "playwright-trace-ai",
+  "version": "0.1.0",
+  "description": "Token-efficient Playwright trace diagnosis with bounded repository context",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "bin": { "playwright-trace-ai": "./dist/bin.js" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE", "skills/playwright-trace-ai"],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "postbuild": "node -e \"require('node:fs').chmodSync('dist/bin.js', 0o755)\"",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint --type-aware --deny-warnings",
+    "knip": "knip",
+    "test": "vitest run --exclude 'tests/e2e/**'",
+    "pretest:e2e": "npm run build",
+    "test:e2e": "vitest run tests/e2e",
+    "traces": "node scripts/make-traces.ts",
+    "check": "npm run lint && npm run typecheck && npm run knip && npm test && npm run build"
+  },
+  "dependencies": { "commander": "^15.1.0" },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "knip": "^6.53.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

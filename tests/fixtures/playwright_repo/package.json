@@ -1,0 +1,10 @@
+{
+  "name": "playwright-trace-ai-e2e-fixture",
+  "private": true,
+  "scripts": {
+    "test:e2e": "playwright test --project=chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.0"
+  }
+}
