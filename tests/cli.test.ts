@@ -1,5 +1,6 @@
 import { spawn, spawnSync } from "node:child_process";
 import {
+  chmodSync,
   globSync,
   mkdirSync,
   mkdtempSync,
@@ -527,6 +528,29 @@ describe("repository and trace discovery", () => {
     expect(unusable.stderr).toContain("No usable failed Playwright trace found after checking 2 candidates");
   });
 
+  it("offers no capture hint for a trace error without a recovery", async () => {
+    const root = project();
+    const dir = join(root, "test-results", "a");
+    writeCliTrace(join(dir, "trace.zip"), { failed: true });
+    const res = await expectJsonErr(["analyze", dir, join(dir, "trace.zip"), "--repo", root], { next: [] });
+    expect(res.stderr).toContain("Duplicate trace archive supplied");
+    const human = await run(["analyze", dir, join(dir, "trace.zip"), "--repo", root]);
+    expect(human.stderr).not.toContain("Next:");
+  });
+
+  it.skipIf(process.getuid?.() === 0)("reports an unreadable test-results directory instead of no trace", async () => {
+    const root = project();
+    const results = join(root, "test-results");
+    writeCliTrace(join(results, "failed", "trace.zip"), { failed: true });
+    chmodSync(results, 0o000);
+    try {
+      const res = await expectJsonErr(["analyze"], { code: "trace_invalid", recovery: null, next: [] }, { cwd: root });
+      expect(res.stderr).toContain("Could not scan test-results for traces: EACCES");
+    } finally {
+      chmodSync(results, 0o755);
+    }
+  });
+
   it("honors a safe custom outputDir and ignores escaping outputDir values", async () => {
     const custom = tempDir();
     touch(join(custom, "playwright.config.ts"), "export default defineConfig({ outputDir: './artifacts/pw' });\n");
@@ -905,7 +929,7 @@ describe("recovery flags, trace errors, and process streams", () => {
         message: "Trace must be a valid ZIP archive",
         recovery: null,
         required_value: null,
-        next: ["npx playwright test --trace=retain-on-failure"],
+        next: [],
         exit_code: 2,
       },
       "Trace must be a valid ZIP archive",

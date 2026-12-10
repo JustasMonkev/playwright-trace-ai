@@ -63,7 +63,7 @@ export function staticImports(value: string): string[] {
     const isJsxClose = value[start - 1] === "<" && /^[\p{L}>]/u.test(value.slice(start + 1, start + 3));
     const regexAllowed =
       !isJsxClose &&
-      (!before || "([{:;,=!?&|+-*%^~<>".includes(before.at(-1) ?? "") || REGEX_BEFORE_RE.test(before));
+      (!before || "([{:;,=!?&|+-*%^~<>".includes(before.at(-1) ?? "") || REGEX_BEFORE_RE.test(before.slice(-200)));
     if (regexAllowed) {
       REGEX_LIT_RE.lastIndex = start;
       const end = start + (REGEX_LIT_RE.exec(value)?.[0].length ?? 1);

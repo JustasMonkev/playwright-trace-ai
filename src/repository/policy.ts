@@ -9,9 +9,10 @@ export const CONFIG_NAMES: readonly string[] = [".ts", ".js", ".mts", ".mjs", ".
 const wordSet = (text: string): ReadonlySet<string> => new Set(text.trim().split(/\s+/u));
 
 const DENIED_DIRS = wordSet(`
-  .git .hg .svn .auth .cache .next .nuxt .output build coverage dist node_modules
-  out playwright-report test-results .aws .docker .gnupg .kube .ssh .config secrets
+  .git .hg .svn .auth .cache .next .nuxt .output coverage node_modules
+  playwright-report test-results .aws .docker .gnupg .kube .ssh .config secrets
 `);
+const BUILD_DIRS = wordSet("build dist out");
 const DENIED_NAMES = wordSet(".htpasswd .netrc .npmrc .pypirc");
 const SSH_KEYS = wordSet("ided25519 idecdsa iddsa idrsa");
 const DENIED_SUFFIXES = wordSet(".env .key .p12 .pem .pfx .tfstate");
@@ -60,7 +61,7 @@ export function stackSeedKind(path: string): SourceKind | null {
   return stem && isSetupStem ? "setup" : null;
 }
 
-export function hardDenied(relative: string): boolean {
+export function hardDenied(relative: string, inRepo = true): boolean {
   const segments = relative
     .toLowerCase()
     .split("/")
@@ -72,6 +73,7 @@ export function hardDenied(relative: string): boolean {
   const tokens = new Set(name.split(/[^a-z0-9]+/u));
   return (
     !parts.isDisjointFrom(DENIED_DIRS) ||
+    (inRepo && !parts.isDisjointFrom(BUILD_DIRS)) ||
     name.startsWith(".env") ||
     DENIED_NAMES.has(name) ||
     SSH_KEYS.has(name.replace(/[-_]/gu, "")) ||

@@ -33,9 +33,8 @@ import {
   REGEX_CTX_RE,
   SAFE_LOCATOR_RE,
   SENSITIVE_HINT_RE,
-  SENSITIVE_KEYS,
+  SENSITIVE_KEY_RE,
   SENSITIVE_METHODS,
-  SENSITIVE_SUFFIXES,
   SRC_INPUT_CALLS,
   SRC_INPUT_RE,
   TOKEN_RE,
@@ -239,8 +238,8 @@ const redactMembers = (value: JsonObject, redactActionValues: boolean): JsonObje
       const lower = key.toLowerCase();
       const norm = lower.replace(/[^a-z0-9]/g, "");
       const isSensitive =
-        SENSITIVE_KEYS.has(norm) ||
-        SENSITIVE_SUFFIXES.some((suffix) => norm.endsWith(suffix)) ||
+        SENSITIVE_KEY_RE.test(key) ||
+        SENSITIVE_KEY_RE.test(norm) ||
         ALWAYS_SENSITIVE_KEYS.has(lower) ||
         (redactActionValues && ACTION_VALUE_KEYS.has(lower));
       if (isSensitive) return [key, REDACTED];

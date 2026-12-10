@@ -404,7 +404,8 @@ export class SnapshotIndex {
       [action.input_snapshot, 1],
       [action.before_snapshot, 2],
     ]);
-    const rank = (snapshot: FrameSnapshot): number => preferredOrder.get(snapshot.name) ?? 3;
+    const rank = (snapshot: FrameSnapshot): number =>
+      snapshot.name === null ? 3 : (preferredOrder.get(snapshot.name) ?? 3);
 
     const byNameMatches = [action.after_snapshot, action.input_snapshot, action.before_snapshot].flatMap((name) =>
       name ? (this.by_name.get(name) ?? []) : [],

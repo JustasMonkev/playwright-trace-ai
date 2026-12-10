@@ -246,7 +246,7 @@ export function discoverTraceCandidates(repo: string): string[] {
     while (pending.length > 0) {
       const dir = pending.pop();
       if (dir === undefined) break;
-      for (const entry of readDirSafe(dir)) {
+      for (const entry of tryFs(() => readdirSync(dir, { withFileTypes: true }), [], ["ENOENT", "ENOTDIR"])) {
         const child = join(dir, entry.name);
         if (entry.isDirectory()) pending.push(child);
         if (entry.name !== "trace.zip") continue;
@@ -258,10 +258,7 @@ export function discoverTraceCandidates(repo: string): string[] {
     }
   } catch (error) {
     if (!isFsError(error)) throw error;
-    throw new TraceValidationError(`Could not scan ${name} for traces: ${error.message}`, {
-      recovery: "capture_trace",
-      cause: error,
-    });
+    throw new TraceValidationError(`Could not scan ${name} for traces: ${error.message}`, { cause: error });
   }
 
   if (candidates.length === 0) {

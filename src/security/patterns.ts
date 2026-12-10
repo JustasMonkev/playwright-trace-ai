@@ -187,8 +187,7 @@ const SENSITIVE_KEY_NAMES = [
   "proxy[_-]?authorization",
   "cookie",
   "set[_-]?cookie",
-  "[A-Za-z0-9_-]*(?:password|passwd)",
-  "pwd",
+  "[A-Za-z0-9_-]*(?:password|passwd|pwd|passphrase)",
   "auth",
   "credentials?",
   "session[_-]?id",
@@ -197,7 +196,6 @@ const SENSITIVE_KEY_NAMES = [
   "pin",
   "[A-Za-z0-9-]*_pass",
   "[A-Za-z0-9_-]*(?:secret|token|api[_-]?key)",
-  "passphrase",
   "[A-Za-z0-9_-]*(?:(?:access|account|private)[_-]?key)",
   "[A-Za-z0-9_-]*(?:database|db)[_-]?url",
   "[A-Za-z0-9_-]*dsn",
@@ -215,6 +213,7 @@ const buildAssignPattern = (separator: string): RegExp =>
 
 export const COLON_ASSIGN_RE = buildAssignPattern(":");
 export const EQ_ASSIGN_RE = buildAssignPattern("=");
+export const SENSITIVE_KEY_RE = pattern(`^(?:${SENSITIVE_KEY_NAMES})$`, "iu");
 export const SENSITIVE_HINT_RE = pattern(
   "(?:auth|cook|pass|pwd|secret|token|key|url|dsn|connect|cred|session|otp|pin)",
   "iu",
@@ -244,7 +243,7 @@ export const URL_PATH_TOKEN_RE = new RegExp(
 
 // Bounded RFC 3986 scheme length prevents O(n^2) backtracking on repeated a-/a./a+ inputs.
 const URL_SCHEME = "[a-z][a-z0-9+.-]{0,31}";
-const ABS_URL_SOURCE = `${WORD_START}${URL_SCHEME}://[^${SPACE_CHARS}'"<>]+`;
+const ABS_URL_SOURCE = `${WORD_START}${URL_SCHEME}://(?:(?<==)${REDACTED}|[^${SPACE_CHARS}'"<>])+`;
 
 export const ABS_URL_RE = pattern(ABS_URL_SOURCE, "giu");
 export const ABS_URL_FULL_RE = pattern(`^(?:${ABS_URL_SOURCE})$`, "iu");
@@ -280,7 +279,7 @@ const URL_CTX_PREFIX = [
 ].join("|");
 
 export const URL_CTX_PATH_RE = pattern(
-  `(?<prefix>(?:${URL_CTX_PREFIX})[ \\t]*["'${BACKTICK}]?\\**)(?<path>/(?!/)[^${SPACE_CHARS}"'${BACKTICK}<>]*)`,
+  `(?<prefix>(?:${URL_CTX_PREFIX})[ \\t]*["'${BACKTICK}]?\\**)(?<path>/(?!/)(?:(?<==)${REDACTED}|[^${SPACE_CHARS}"'${BACKTICK}<>])*)`,
   "gu",
 );
 
@@ -336,25 +335,6 @@ export const FS_ROOTS = wordSet(`
   github home lib mnt nix opt private proc root run runner sbin srv sys tmp usr var
   work workspaces workspace
 `);
-
-export const SENSITIVE_KEYS = wordSet(`
-  authorization proxyauthorization cookie setcookie databaseurl dburl dsn
-  connectionstring connectionuri clientcertificates auth credential credentials
-  sessionid otp
-`);
-
-export const SENSITIVE_SUFFIXES: readonly string[] = [
-  "password",
-  "passwd",
-  "pwd",
-  "secret",
-  "token",
-  "apikey",
-  "accesskey",
-  "accountkey",
-  "privatekey",
-  "passphrase",
-];
 
 export const ACTION_VALUE_KEYS = wordSet(
   "arg expectedtext expectedvalue expression files html payload text value values",
