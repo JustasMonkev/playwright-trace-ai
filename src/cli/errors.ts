@@ -108,7 +108,7 @@ export function reportFailure(
   const trace = error instanceof TraceValidationError ? error : undefined;
   const spec = trace?.recovery ? RECOVERY[trace.recovery] : undefined;
   const rawHints = trace
-    ? (spec ? spec.hints(trace.requiredValue, context) : CAPTURE_TRACE)
+    ? (spec?.hints(trace.requiredValue, context) ?? [])
     : "check --repo, then rerun from the Playwright project root.";
   const hints: Hint[] = typeof rawHints === "string" ? [["Next: ", rawHints]] : rawHints;
 

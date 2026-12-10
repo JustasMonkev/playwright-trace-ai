@@ -54,6 +54,7 @@ const snapshot = (fields: {
   call_id?: string;
   page_id?: string;
   frame_id?: string;
+  timestamp?: number;
   html: JsonValue;
 }): FrameSnapshot => newFrameSnapshot({ call_id: "call@1", page_id: "page@1", frame_id: "frame@1", ...fields });
 const build = (...snapshots: FrameSnapshot[]): SnapshotIndex =>
@@ -183,6 +184,13 @@ describe("SnapshotIndex cases", () => {
       snapshot({ name: `snapshot-${index}`, call_id: "shared-call", html: ["button", {}, "Submit"] }),
     );
     expect(build(...many).by_call.get("shared-call")).toHaveLength(12);
+  });
+
+  test("never ranks an unnamed snapshot as a preferred snapshot", () => {
+    const unnamed = snapshot({ name: null, timestamp: 2, html: ["DIV", {}, "unnamed"] });
+    const before = snapshot({ name: "before@c1", timestamp: 1, html: ["DIV", {}, "before"] });
+    const action = newAction({ call_id: "call@1", before_snapshot: "before@c1", after_snapshot: null });
+    expect(build(unnamed, before).forAction(action)).toEqual([before, unnamed]);
   });
 
   test("bounds text work when references fan out to the same nodes", () => {

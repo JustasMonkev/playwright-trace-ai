@@ -304,6 +304,60 @@ describe("synthetic repository security and edge cases", () => {
     ]);
   });
 
+  it("keeps embedded sources under a CI clone directory named like build output", () => {
+    const prefix = "/opt/atlassian/pipelines/agent/build";
+    const embedded = (file: string): ContextBundle =>
+      retrieveRepositoryContext(makeTemp(), [
+        failingRun([frameAt(file)], { embedded: new Map([[file, "const BODY = 'embedded-body';"]]) }),
+      ]);
+    const spec = embedded(`${prefix}/tests/login.spec.ts`);
+    expect(spec.files.map((s) => [s.path, s.content])).toEqual([
+      ["embedded/login.spec.ts", "const BODY = 'embedded-body';"],
+    ]);
+    for (const secret of [".env", "secrets/login.spec.ts", "tests/auth.json", ".ssh/login.spec.ts"]) {
+      const denied = embedded(`${prefix}/${secret}`);
+      expect([secret, denied.files.length, JSON.stringify(denied).includes("embedded-body")]).toEqual([
+        secret,
+        0,
+        false,
+      ]);
+    }
+  });
+
+  it("still hard-denies repository files under build output directories", () => {
+    const root = makeTemp();
+    write(join(root, "dist/helper.ts"), "export const BUILT = 'built-output';\n");
+    write(join(root, "example.spec.ts"), "import './dist/helper';\n");
+    const bundle = retrieveRepositoryContext(root, [failingRun([frameAt(join(root, "example.spec.ts"))])]);
+    expect(bundle.excluded_paths).toContain("dist/helper.ts");
+    expect(JSON.stringify(bundle)).not.toContain("built-output");
+  });
+
+  it("excerpts every hinted line of one file, merging overlapping windows within budgets", () => {
+    const root = makeTemp();
+    const spec = join(root, "tests", "many.spec.ts");
+    write(spec, Array.from({ length: 400 }, (_, i) => `// line ${i + 1}`).join("\n"));
+    const runs = [20, 300, 24].map((line) => failingRun([frameAt(spec, line)], { tracePath: `t${line}.zip` }));
+    const excerpts = (bundle: ContextBundle): Array<[number, number]> =>
+      bundle.files.filter((s) => s.path === "tests/many.spec.ts").map((s) => [s.start_line, s.end_line]);
+    const full = retrieveRepositoryContext(root, runs);
+    expect(excerpts(full)).toEqual([
+      [13, 31],
+      [293, 307],
+    ]);
+    expect(full.files[1]?.content.split("\n").at(7)).toBe("// line 300");
+
+    const tight = retrieveRepositoryContext(root, runs, limits({ max_characters: 208 }));
+    expect(excerpts(tight)).toEqual([[13, 31]]);
+    expect(tight.characters).toBe(208);
+    expect(tight.limitations).toContain("Source character or token budget exhausted");
+    expect(excerpts(retrieveRepositoryContext(root, runs, limits({ max_files: 1 })))).toEqual([[13, 31]]);
+
+    const perFile = retrieveRepositoryContext(root, runs, limits({ max_characters_per_file: 300 }));
+    expect(excerpts(perFile).map(([start]) => start)).toEqual([13, 293]);
+    expect(perFile.characters).toBe(300);
+  });
+
   it("applies user exclude globs to embedded sources", () => {
     const root = makeTemp();
     const run = failingRun([frameAt("/outside/project/internal/billing.spec.ts")], {
@@ -630,5 +684,22 @@ describe("safe reads, aliases and configuration", () => {
         "Skipped tests/latin.ts: not a UTF-8 text file",
       ]),
     );
+  });
+});
+
+describe("lexer scaling", () => {
+  it("scans a division-heavy 600 KB file in linear time", () => {
+    const source = `import './dep';\n${"const x = a/b;\n".repeat(40_000)}if (ok) /import '.\\/no'/.test(v);\n`;
+    const start = performance.now();
+    expect(staticImports(source)).toEqual(["./dep"]);
+    expect(staticImports(`import './dep';\n${"x = (a)/b\n".repeat(60_000)}`)).toEqual(["./dep"]);
+    expect(performance.now() - start).toBeLessThan(1000);
+  });
+
+  it("keeps a regex after a control header longer than any fixed lookback", () => {
+    expect(staticImports(`if (${"condition && ".repeat(20)}ok) /import 'fake-dependency'/.test(v);`)).toEqual([]);
+    expect(staticImports("if (x === '(') /import 'fake-dependency'/.test(v);")).toEqual([]);
+    expect(staticImports("if (/* ( */ x) /import 'fake-dependency'/.test(v);")).toEqual([]);
+    expect(staticImports("x = ')' / 2; import './real';")).toEqual(["./real"]);
   });
 });

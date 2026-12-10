@@ -27,10 +27,26 @@ const IMPORT_RE = identPattern(
   ].join("|") + String.raw`(?<quote>['"])(?<path>[^'"\n]+)\k<quote>`,
   "gu",
 );
-const REGEX_BEFORE_RE = identPattern(
-  String.raw`(?<!$IDENT)(?:(?:await|case|delete|in|instanceof|of|return|throw|typeof|void|yield)|` +
-    String.raw`(?:catch|for|if|switch|while|with)\s*\([^;{}]*\))\s*$`,
+const KEYWORD_BEFORE_RE = identPattern(
+  String.raw`(?<!$IDENT)(?:await|case|delete|in|instanceof|of|return|throw|typeof|void|yield)$`,
 );
+const CONTROL_KEYWORD_RE = identPattern(String.raw`(?<!$IDENT)(?:catch|for|if|switch|while|with)$`);
+
+// `before` is trimmed. A regex may follow a keyword or a `control (…)` header. The header is found by
+// matching parentheses back from the final `)`, so each check reads only that group and long files
+// stay linear. `code[i]` is false inside strings, comments and regexes, whose parentheses don't count.
+function regexMayFollow(before: string, code: readonly boolean[]): boolean {
+  if (KEYWORD_BEFORE_RE.test(before.slice(-11))) return true;
+  let depth = 0;
+  for (let index = before.length - 1; index >= 0; index -= 1) {
+    const char = code[index] ? before.charAt(index) : " ";
+    if (char === ")") depth += 1;
+    else if (char === "(") depth -= 1;
+    else if (depth === 0 || ";{}".includes(char)) return false;
+    if (depth === 0) return CONTROL_KEYWORD_RE.test(before.slice(0, index).trimEnd().slice(-7));
+  }
+  return false;
+}
 
 export const stripJavascriptComments = (value: string): string =>
   value
@@ -63,7 +79,7 @@ export function staticImports(value: string): string[] {
     const isJsxClose = value[start - 1] === "<" && /^[\p{L}>]/u.test(value.slice(start + 1, start + 3));
     const regexAllowed =
       !isJsxClose &&
-      (!before || "([{:;,=!?&|+-*%^~<>".includes(before.at(-1) ?? "") || REGEX_BEFORE_RE.test(before));
+      (!before || "([{:;,=!?&|+-*%^~<>".includes(before.at(-1) ?? "") || regexMayFollow(before, code));
     if (regexAllowed) {
       REGEX_LIT_RE.lastIndex = start;
       const end = start + (REGEX_LIT_RE.exec(value)?.[0].length ?? 1);

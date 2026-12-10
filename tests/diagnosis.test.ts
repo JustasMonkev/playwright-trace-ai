@@ -293,6 +293,21 @@ describe("dom accessibility", () => {
     expect(analyze(trace).diagnosis.primary_root_cause).toContain(COMPATIBLE);
   });
 
+  test("matching accessible name beyond the twelfth candidate is still compared", () => {
+    const trace = addDom(
+      run("waiting for getByRole('button', { name: 'Place order' }) timed out", { method: "click" }),
+      dom(
+        ...Array.from({ length: 14 }, (_, i): JsonValue => ["BUTTON", {}, `Option ${i + 1}`]),
+        ["BUTTON", {}, "Place order"],
+      ),
+    );
+    const report = analyze(trace);
+    expect(report.diagnosis.primary_root_cause).toContain(COMPATIBLE);
+    const summary = report.evidence.find((i) => i.kind === "dom_snapshot")?.summary;
+    expect(summary).toContain("accessible_count[button]=15");
+    expect(summary).not.toContain('"Option 13"');
+  });
+
   test("explicit ARIA role and escaped quotes match requested locator", () => {
     const trace = addDom(
       run("waiting for getByRole('checkbox', { name: 'Say \"Go\"' }) timed out", { method: "click" }),
@@ -744,6 +759,19 @@ describe("login, fixtures, and locations", () => {
     expect(cited(loginReport).every((i) => !i.summary.includes("/dashboard"))).toBe(true);
   });
 
+  test("keeps the test error over network noise when its message has trailing whitespace", () => {
+    const report = analyze(
+      newTraceRun({
+        trace_path: "trace.zip",
+        errors: [newTraceError({ message: "Error: boom in setup\n", stack: [FRAME] })],
+        network: [net("GET", "https://example.test/api/me", 401)],
+      }),
+      bundle(),
+      limits({ max_items: 1 }),
+    );
+    expect(report.evidence.map((i) => i.kind)).toEqual(["test_error"]);
+  });
+
   test("global-setup test error classifies as fixture_failure", () => {
     const setupError = newTraceRun({
       trace_path: "trace.zip",
@@ -803,6 +831,17 @@ describe("login, fixtures, and locations", () => {
     first(looped).stack = [newStackFrame({ file: loop, line: 1 })];
     const report = analyze(looped, newContextBundle({ root: dir }));
     expect(report.diagnosis.relevant_code_locations[0]?.path).toBeNull();
+  });
+
+  test("two line-0 frames in one file give one location", () => {
+    const trace = run("unclassified failure");
+    first(trace).stack = [
+      newStackFrame({ file: "/repo/tests/example.spec.ts", line: 0, column: 0 }),
+      newStackFrame({ file: "/repo/tests/example.spec.ts", line: 0, column: 0 }),
+    ];
+    expect(analyze(trace).diagnosis.relevant_code_locations.map((l) => [l.path, l.line])).toEqual([
+      ["tests/example.spec.ts", 1],
+    ]);
   });
 
   test("missing stack frames cap confidence and report unavailable location", () => {

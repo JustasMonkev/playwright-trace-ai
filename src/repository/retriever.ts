@@ -295,7 +295,7 @@ export class RepositoryRetriever {
       const path = this.#mapFrame(frame);
       const owner = owners[index];
       if (!path && owner) {
-        if (hardDenied(owner.normalized) || hardDenied(owner.name)) {
+        if (hardDenied(owner.normalized, false) || hardDenied(owner.name)) {
           this.bundle.excluded_paths.push(owner.name);
           this.bundle.limitations.push(`Skipped hard-denied embedded source: ${owner.base}`);
         } else if (
@@ -485,49 +485,57 @@ export class RepositoryRetriever {
     const sortedHints = [...(source.hints ?? [])].sort((a, b) => a - b);
     const key = JSON.stringify([source.path, source.kind, source.reason, sortedHints, raw]);
     if (this.#contextKeys.has(key)) return true;
-    const maxChars = Math.min(this.limits.max_characters - this.bundle.characters, this.limits.max_characters_per_file);
-    // conservativeTokenCount counts 1 token per UTF-8 byte, so maxBytes caps this file by remaining token budget.
-    const maxBytes = Math.min(
-      this.limits.max_tokens - this.bundle.conservative_tokens,
-      this.limits.max_characters_per_file,
-    );
-    if (this.bundle.files.length >= this.limits.max_files || maxChars <= 0 || maxBytes <= 0) {
-      this.bundle.limitations.push(
-        this.bundle.files.length >= this.limits.max_files
-          ? "Source file budget exhausted"
-          : "Source character or token budget exhausted",
-      );
-      return false;
-    }
     const lines = redactText(raw).split(/\r\n|[\n\r\u2028\u2029]/u);
     if (lines.at(-1) === "") lines.pop();
-    const pos = [...(source.hints ?? [])].filter((v) => v > 0);
-    const line = pos.length > 0 ? Math.min(...pos) : 1;
-    const hasHints = Boolean(source.hints?.size);
-    const start = hasHints ? Math.max(1, line - 7) : 1;
-    const snippet = (hasHints ? lines.slice(start - 1, line + 7) : lines).join("\n").slice(0, maxChars);
-    const encoded = Buffer.from(snippet, "utf8");
-    let cut = Math.min(encoded.length, maxBytes);
-    while (cut > 0 && cut < encoded.length && ((encoded[cut] ?? 0) & 0xc0) === 0x80) cut -= 1;
-    const content = encoded.subarray(0, cut).toString("utf8");
-    if (!content) return false;
-    this.bundle.files.push(
-      newSourceContext({
-        path: source.path,
-        kind: source.kind,
-        content,
-        start_line: start,
-        end_line: start + content.split("\n").length - 1,
-        reason: source.reason,
-        origin: source.origin,
-        frame_file: source.frameFile ?? null,
-        embedded_trace_ids: source.traceIds ?? [],
-      }),
-    );
-    this.bundle.characters += content.length;
-    this.bundle.conservative_tokens += conservativeTokenCount(content);
-    this.#contextKeys.add(key);
-    return true;
+    const windows: Array<[start: number, end: number]> = [];
+    for (const line of sortedHints.filter((v) => v > 0)) {
+      const last = windows.at(-1);
+      if (last && line - 7 <= last[1] + 1) last[1] = line + 7;
+      else windows.push([Math.max(1, line - 7), line + 7]);
+    }
+    if (windows.length === 0) windows.push([1, sortedHints.length > 0 ? 8 : lines.length]);
+    let fileBytes = 0;
+    for (const [start, end] of windows) {
+      // All windows of one file share max_characters_per_file. conservativeTokenCount counts 1 token
+      // per UTF-8 byte, so the byte cap also holds the remaining token budget.
+      const fileLeft = this.limits.max_characters_per_file - fileBytes;
+      const maxChars = Math.min(this.limits.max_characters - this.bundle.characters, fileLeft);
+      const maxBytes = Math.min(this.limits.max_tokens - this.bundle.conservative_tokens, fileLeft);
+      if (fileLeft <= 0) break;
+      if (this.bundle.files.length >= this.limits.max_files || maxChars <= 0 || maxBytes <= 0) {
+        this.bundle.limitations.push(
+          this.bundle.files.length >= this.limits.max_files
+            ? "Source file budget exhausted"
+            : "Source character or token budget exhausted",
+        );
+        break;
+      }
+      const snippet = lines.slice(start - 1, end).join("\n").slice(0, maxChars);
+      const encoded = Buffer.from(snippet, "utf8");
+      let cut = Math.min(encoded.length, maxBytes);
+      while (cut > 0 && cut < encoded.length && ((encoded[cut] ?? 0) & 0xc0) === 0x80) cut -= 1;
+      const content = encoded.subarray(0, cut).toString("utf8");
+      if (!content) continue;
+      this.bundle.files.push(
+        newSourceContext({
+          path: source.path,
+          kind: source.kind,
+          content,
+          start_line: start,
+          end_line: start + content.split("\n").length - 1,
+          reason: source.reason,
+          origin: source.origin,
+          frame_file: source.frameFile ?? null,
+          embedded_trace_ids: source.traceIds ?? [],
+        }),
+      );
+      const bytes = conservativeTokenCount(content);
+      this.bundle.characters += content.length;
+      this.bundle.conservative_tokens += bytes;
+      fileBytes += bytes;
+    }
+    if (fileBytes > 0) this.#contextKeys.add(key);
+    return fileBytes > 0;
   }
 }
 

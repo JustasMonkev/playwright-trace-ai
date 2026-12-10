@@ -436,3 +436,25 @@ describe("readable redaction", () => {
     expect(redactText("pk\u005flive_51QWERTYUIOPASDFGHJKLZXCVBNM")).toBe("pk\u005flive_51QWERTYUIOPASDFGHJKLZXCVBNM");
   });
 });
+
+describe("review fixes", () => {
+  it("redacts the same sensitive keys in objects as in text", () => {
+    const secrets = { db_pass: "hunter2", pin: "4821", pass: "hunter2", userPwd: "hunter2", "Set-Cookie": "a=b" };
+    expect(redactObject(secrets)).toEqual(Object.fromEntries(Object.keys(secrets).map((key) => [key, REDACTED])));
+    for (const [key, value] of Object.entries(secrets)) expect(redactText(`${key}=${value}`)).not.toContain(value);
+    const certificates = [{ pfx: "BINARY_CERT", key: "PRIVATE_KEY" }];
+    expect(redactObject({ client_certificates: certificates, "client-certificates": certificates })).toEqual({
+      client_certificates: REDACTED,
+      "client-certificates": REDACTED,
+    });
+    const harmless = { passed: "yes", pinned: "top", spin: "left", compass: "north", bypass: "off" };
+    expect(redactObject(harmless)).toEqual(harmless);
+  });
+
+  it("leaves no stray marker after a URL whose query holds a sensitive key", () => {
+    expect(redactText("http://localhost:3000/a?x=1&token=abc")).toBe(
+      "http://localhost:3000/a?x=%3Credacted%3E&token=%3Credacted%3E",
+    );
+    expect(redactText("GET /api/orders?token=abc&x=1")).toBe("GET /api/orders?token=%3Credacted%3E");
+  });
+});

@@ -251,9 +251,9 @@ export function codeLocations(failure: Failure, bundle: ContextBundle): CodeLoca
   const result: CodeLocation[] = [];
   for (const frame of stack) {
     const located = relativeFrame(frame, bundle, failure.run);
-    if (located === null || result.some((item) => item.path === located.file && item.line === located.line)) {
-      continue;
-    }
+    if (located === null) continue;
+    const line = Math.max(1, located.line);
+    if (result.some((item) => item.path === located.file && item.line === line)) continue;
     const src = bundle.files.find((s) => s.path === located.file);
     const reason =
       src === undefined
@@ -268,7 +268,7 @@ export function codeLocations(failure: Failure, bundle: ContextBundle): CodeLoca
     result.push(
       newCodeLocation({
         path: located.file,
-        line: Math.max(1, located.line),
+        line,
         column: Math.max(0, located.column),
         reason,
       }),
@@ -377,10 +377,9 @@ function collectSnapshotCandidate(
   }
   const selected = selectSnapshot(run, options, action, locator, payloads);
   if (selected === undefined) return;
-  const shownNames = selected.names.slice(0, 12);
   const markers = locator
     ? `; accessible_count[${locator[0]}]=${selected.names.length}` +
-      `; accessible_names[${locator[0]}]=${JSON.stringify(shownNames)}`
+      `; accessible_names[${locator[0]}]=${JSON.stringify(selected.names.slice(0, 12))}`
     : "";
   const summary =
     `DOM near failed action; call_id=${callId}${markers}` +
@@ -392,7 +391,7 @@ function collectSnapshotCandidate(
       ? {
           callId: action.call_id,
           accessibleRole: locator[0],
-          accessibleNames: shownNames,
+          accessibleNames: selected.names,
           accessibleCount: selected.names.length,
           visibleText: selected.visibleText,
         }
@@ -616,10 +615,11 @@ function selectEvidence(
 ): Evidence[] {
   const { category, failure, applyBudget = true } = options;
   const primaryLabel = traceLabel(failure.run);
+  const failureSummary = truncateText(redactText(failure.message).trim(), 8_000);
   const isFailureRecord = (c: Candidate): boolean =>
     c.trace === primaryLabel &&
     (failure.action === null
-      ? c.kind === "test_error" && c.summary === failure.message
+      ? c.kind === "test_error" && c.summary === failureSummary
       : (c.kind === "failed_action" || c.kind === "action_log") &&
         c.meta.callId === failure.action.call_id);
   const selectionScore = (c: Candidate): number => {

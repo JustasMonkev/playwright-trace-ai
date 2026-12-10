@@ -394,8 +394,9 @@ function appendEventRecord(ctx: Context, kind: string, record: T.JsonObject, par
     );
   } else if (kind === "event:page" || kind === "event:pageClosed") {
     const pageId = T.stringField(params, "pageId");
-    if (pageId === null || ctx.page_map.size >= MAX_PAGES) return;
+    if (pageId === null) return;
     if (kind === "event:page") {
+      if (ctx.page_map.size >= MAX_PAGES) return;
       ctx.page_map.set(
         pageId,
         T.newPageRecord({

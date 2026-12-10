@@ -148,6 +148,21 @@ describe("trace schema versions", () => {
     }
   });
 
+  test("records pageClosed for a known page once the page cap is reached", () => {
+    const pages = Array.from({ length: 1_000 }, (_, index) => ({
+      type: "event",
+      method: "page",
+      time: 1,
+      params: { pageId: `p${index}` },
+    }));
+    const trace = writeTrace({
+      "trace.trace": jsonl(library, ...pages, { type: "event", method: "pageClosed", time: 5, params: { pageId: "p0" } }),
+    });
+    const run = parseTrace(trace);
+    expect(run.pages).toHaveLength(1_000);
+    expect(run.pages[0]).toMatchObject({ page_id: "p0", closed_at: 5 });
+  });
+
   test("merges v10 runner and library actions with phased snapshots", () => {
     const v10 = writeTrace({
       "test.trace": jsonl(
