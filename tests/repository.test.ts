@@ -698,5 +698,8 @@ describe("lexer scaling", () => {
 
   it("keeps a regex after a control header longer than any fixed lookback", () => {
     expect(staticImports(`if (${"condition && ".repeat(20)}ok) /import 'fake-dependency'/.test(v);`)).toEqual([]);
+    expect(staticImports("if (x === '(') /import 'fake-dependency'/.test(v);")).toEqual([]);
+    expect(staticImports("if (/* ( */ x) /import 'fake-dependency'/.test(v);")).toEqual([]);
+    expect(staticImports("x = ')' / 2; import './real';")).toEqual(["./real"]);
   });
 });
