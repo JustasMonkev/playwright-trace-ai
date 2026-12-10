@@ -494,17 +494,14 @@ export class RepositoryRetriever {
       else windows.push([Math.max(1, line - 7), line + 7]);
     }
     if (windows.length === 0) windows.push([1, sortedHints.length > 0 ? 8 : lines.length]);
-    let added = false;
+    let fileBytes = 0;
     for (const [start, end] of windows) {
-      const maxChars = Math.min(
-        this.limits.max_characters - this.bundle.characters,
-        this.limits.max_characters_per_file,
-      );
-      // conservativeTokenCount counts 1 token per UTF-8 byte, so maxBytes caps this file by remaining token budget.
-      const maxBytes = Math.min(
-        this.limits.max_tokens - this.bundle.conservative_tokens,
-        this.limits.max_characters_per_file,
-      );
+      // All windows of one file share max_characters_per_file. conservativeTokenCount counts 1 token
+      // per UTF-8 byte, so the byte cap also holds the remaining token budget.
+      const fileLeft = this.limits.max_characters_per_file - fileBytes;
+      const maxChars = Math.min(this.limits.max_characters - this.bundle.characters, fileLeft);
+      const maxBytes = Math.min(this.limits.max_tokens - this.bundle.conservative_tokens, fileLeft);
+      if (fileLeft <= 0) break;
       if (this.bundle.files.length >= this.limits.max_files || maxChars <= 0 || maxBytes <= 0) {
         this.bundle.limitations.push(
           this.bundle.files.length >= this.limits.max_files
@@ -532,12 +529,13 @@ export class RepositoryRetriever {
           embedded_trace_ids: source.traceIds ?? [],
         }),
       );
+      const bytes = conservativeTokenCount(content);
       this.bundle.characters += content.length;
-      this.bundle.conservative_tokens += conservativeTokenCount(content);
-      added = true;
+      this.bundle.conservative_tokens += bytes;
+      fileBytes += bytes;
     }
-    if (added) this.#contextKeys.add(key);
-    return added;
+    if (fileBytes > 0) this.#contextKeys.add(key);
+    return fileBytes > 0;
   }
 }
 

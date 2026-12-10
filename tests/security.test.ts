@@ -442,6 +442,11 @@ describe("review fixes", () => {
     const secrets = { db_pass: "hunter2", pin: "4821", pass: "hunter2", userPwd: "hunter2", "Set-Cookie": "a=b" };
     expect(redactObject(secrets)).toEqual(Object.fromEntries(Object.keys(secrets).map((key) => [key, REDACTED])));
     for (const [key, value] of Object.entries(secrets)) expect(redactText(`${key}=${value}`)).not.toContain(value);
+    const certificates = [{ pfx: "BINARY_CERT", key: "PRIVATE_KEY" }];
+    expect(redactObject({ client_certificates: certificates, "client-certificates": certificates })).toEqual({
+      client_certificates: REDACTED,
+      "client-certificates": REDACTED,
+    });
     const harmless = { passed: "yes", pinned: "top", spin: "left", compass: "north", bypass: "off" };
     expect(redactObject(harmless)).toEqual(harmless);
   });

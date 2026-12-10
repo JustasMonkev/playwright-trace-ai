@@ -240,7 +240,7 @@ const redactMembers = (value: JsonObject, redactActionValues: boolean): JsonObje
       const isSensitive =
         SENSITIVE_KEY_RE.test(key) ||
         SENSITIVE_KEY_RE.test(norm) ||
-        ALWAYS_SENSITIVE_KEYS.has(lower) ||
+        ALWAYS_SENSITIVE_KEYS.has(norm) ||
         (redactActionValues && ACTION_VALUE_KEYS.has(lower));
       if (isSensitive) return [key, REDACTED];
       if (norm === "url" && typeof item === "string") return [key, sanitizeUrlLike(item)];

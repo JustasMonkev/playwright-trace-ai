@@ -352,6 +352,10 @@ describe("synthetic repository security and edge cases", () => {
     expect(tight.characters).toBe(208);
     expect(tight.limitations).toContain("Source character or token budget exhausted");
     expect(excerpts(retrieveRepositoryContext(root, runs, limits({ max_files: 1 })))).toEqual([[13, 31]]);
+
+    const perFile = retrieveRepositoryContext(root, runs, limits({ max_characters_per_file: 300 }));
+    expect(excerpts(perFile).map(([start]) => start)).toEqual([13, 293]);
+    expect(perFile.characters).toBe(300);
   });
 
   it("applies user exclude globs to embedded sources", () => {
@@ -688,6 +692,11 @@ describe("lexer scaling", () => {
     const source = `import './dep';\n${"const x = a/b;\n".repeat(40_000)}if (ok) /import '.\\/no'/.test(v);\n`;
     const start = performance.now();
     expect(staticImports(source)).toEqual(["./dep"]);
+    expect(staticImports(`import './dep';\n${"x = (a)/b\n".repeat(60_000)}`)).toEqual(["./dep"]);
     expect(performance.now() - start).toBeLessThan(1000);
+  });
+
+  it("keeps a regex after a control header longer than any fixed lookback", () => {
+    expect(staticImports(`if (${"condition && ".repeat(20)}ok) /import 'fake-dependency'/.test(v);`)).toEqual([]);
   });
 });
